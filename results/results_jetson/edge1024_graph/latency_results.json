@@ -1,0 +1,113 @@
+{
+  "platform": {
+    "device": "Orin",
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "python": "3.10.12",
+    "nvpmodel": "NV Power Mode: MAXN_SUPER\n2",
+    "l4t": "# R36 (release), REVISION: 4.4, GCID: 41062509, BOARD: generic, EABI: aarch64, DATE: Mon Jun 16 16:07:13 UTC 2025",
+    "model": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super"
+  },
+  "n_timed": 50,
+  "n_warmup": 5,
+  "verifier_dtype": "torch.float32",
+  "settings": {
+    "cap_tokens": 72,
+    "cap_edge": 1024,
+    "dtype": "torch.bfloat16",
+    "graph": true,
+    "verifier_dtype": "float32"
+  },
+  "latency_ms": {
+    "cap_preprocess_ms": {
+      "mean": 189.33566848001647,
+      "p50": 185.7158289999461,
+      "p95": 196.922695549938
+    },
+    "cap_prefill_ms": {
+      "mean": 345.32806393999635,
+      "p50": 345.73370599991904,
+      "p95": 354.37882085007004
+    },
+    "cap_decode_ms": {
+      "mean": 1170.3809140000067,
+      "p50": 1169.08839849998,
+      "p95": 1178.7012048498354
+    },
+    "estimator_ms": {
+      "mean": 600.5857453999943,
+      "p50": 594.0670549998686,
+      "p95": 603.3274980501119
+    },
+    "captioner_ms": {
+      "mean": 1705.9834995000433,
+      "p50": 1704.008267000063,
+      "p95": 1724.736136700153
+    },
+    "f_s_ms": {
+      "mean": 58.24260919996959,
+      "p50": 58.07409299995925,
+      "p95": 59.88558744995771
+    },
+    "f_p_ms": {
+      "mean": 44.789814239975385,
+      "p50": 44.751906500096084,
+      "p95": 50.49078859990459
+    },
+    "self_only_ms": {
+      "mean": 2364.8118541000076,
+      "p50": 2351.9408245001614,
+      "p95": 2380.4855074999978
+    },
+    "peer_corroborated_ms": {
+      "mean": 2409.601668339983,
+      "p50": 2396.7095009998047,
+      "p95": 2428.7762218000807
+    },
+    "captioner_ms_per_new_token": 26.245899992308363,
+    "mean_tiles": 5.0,
+    "mean_prompt_tokens": 359.0,
+    "mean_new_tokens": 65.0,
+    "cap_decode_ms_per_token": 18.287201781250104
+  },
+  "weights_gpu_mb": {
+    "density_estimator": 186.05810546875,
+    "captioner": 532.91162109375,
+    "f_s": 543.86279296875,
+    "f_p": 542.50341796875,
+    "total": 1805.3359375
+  },
+  "peak_gpu_allocated_mb": 2012.09521484375,
+  "power_idle": {
+    "vdd_in_mw_mean": 4316.333333333333,
+    "ram_used_mb_mean": 3537.0,
+    "gpu_load_pct_mean": 1.6458333333333333,
+    "gpu_temp_c_mean": 54.96122916666667,
+    "cpu_temp_c_mean": 55.4703125,
+    "vdd_in_mw_max": 4992.0,
+    "ram_used_mb_max": 3537.0,
+    "gpu_temp_c_max": 55.718,
+    "n_samples": 48
+  },
+  "power_run": {
+    "vdd_in_mw_mean": 13878.752136752137,
+    "ram_used_mb_mean": 5948.6735042735045,
+    "gpu_load_pct_mean": 73.96581196581197,
+    "gpu_temp_c_mean": 58.52826153846154,
+    "cpu_temp_c_mean": 58.06985982905983,
+    "vdd_in_mw_max": 15482.0,
+    "ram_used_mb_max": 6053.0,
+    "gpu_temp_c_max": 61.5,
+    "n_samples": 585
+  },
+  "throttle": {
+    "oc_event_delta": {
+      "hwmon3/oc3_event_cnt": 5433,
+      "hwmon3/oc1_event_cnt": 0,
+      "hwmon3/oc2_event_cnt": 0
+    },
+    "throttled": true
+  },
+  "energy_per_report_J_self_only": 32.82063757310726,
+  "energy_per_report_J_peer_corroborated": 33.44226430319505
+}

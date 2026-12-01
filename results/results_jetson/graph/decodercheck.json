@@ -1,0 +1,15 @@
+{
+  "n": 30,
+  "settings": {
+    "cap_tokens": 72,
+    "cap_edge": null,
+    "dtype": "torch.bfloat16",
+    "graph": true,
+    "verifier_dtype": "float32"
+  },
+  "graph_identical_to_hf": 0.36666666666666664,
+  "hf_identical_to_a100": 0.26666666666666666,
+  "graph_identical_to_a100": 0.23333333333333334,
+  "mean_hf_s": 6.948538787066597,
+  "mean_graph_s": 2.4450259850000293
+}

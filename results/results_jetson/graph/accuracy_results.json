@@ -1,0 +1,130 @@
+{
+  "platform": {
+    "device": "Orin",
+    "torch": "2.8.0",
+    "transformers": "4.57.1",
+    "python": "3.10.12",
+    "nvpmodel": "NV Power Mode: MAXN_SUPER\n2",
+    "l4t": "# R36 (release), REVISION: 4.4, GCID: 41062509, BOARD: generic, EABI: aarch64, DATE: Mon Jun 16 16:07:13 UTC 2025",
+    "model": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super"
+  },
+  "verifier_dtype": "torch.float32",
+  "settings": {
+    "cap_tokens": 72,
+    "cap_edge": null,
+    "dtype": "torch.bfloat16",
+    "graph": true,
+    "verifier_dtype": "float32"
+  },
+  "weights_gpu_mb": {
+    "density_estimator": 186.05810546875,
+    "captioner": 532.91162109375,
+    "f_s": 543.86279296875,
+    "f_p": 542.50341796875,
+    "total": 1805.3359375
+  },
+  "jetson": {
+    "f_s": {
+      "E1": 0.7034883720930233,
+      "E3": 0.7377049180327869,
+      "E5": 0.8255813953488372,
+      "E6": 0.2936046511627907,
+      "E3_supra": 0.8631578947368421,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.776500638569604,
+      "L2_caught": 0.2936046511627907
+    },
+    "f_p": {
+      "E1": 0.7209302325581395,
+      "E3": 0.7295081967213115,
+      "E5": 0.7238372093023255,
+      "E6": 0.7093023255813954,
+      "E3_supra": 0.8421052631578947,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.7369093231162197,
+      "L2_caught": 0.7093023255813954
+    },
+    "D_j": {
+      "E1": 0.6453488372093024,
+      "E3": 0.7459016393442623,
+      "E5": 0.8430232558139535,
+      "E6": 0.7412790697674418,
+      "E3_supra": 0.8631578947368421,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.7586206896551724,
+      "L2_caught": 0.7412790697674418
+    }
+  },
+  "a100_seed42": {
+    "f_s": {
+      "E1": 0.6918604651162791,
+      "E3": 0.7377049180327869,
+      "E5": 0.8313953488372093,
+      "E6": 0.3081395348837209,
+      "E3_supra": 0.8631578947368421,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.7739463601532567,
+      "L2_caught": 0.3081395348837209
+    },
+    "f_p": {
+      "E1": 0.7151162790697675,
+      "E3": 0.7213114754098361,
+      "E5": 0.7325581395348837,
+      "E6": 0.7238372093023255,
+      "E3_supra": 0.8421052631578947,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.7381864623243933,
+      "L2_caught": 0.7238372093023255
+    },
+    "D_j": {
+      "E1": 0.6482558139534884,
+      "E3": 0.7377049180327869,
+      "E5": 0.8633720930232558,
+      "E6": 0.75,
+      "E3_supra": 0.8631578947368421,
+      "E3_supra_n": 95,
+      "L1_accuracy": 0.768837803320562,
+      "L2_caught": 0.75
+    }
+  },
+  "fidelity": {
+    "n_images": 372,
+    "n_pairs": 1154,
+    "n_pairs_matched_to_a100": 1154,
+    "tier_agreement_with_a100": 1.0,
+    "caption_identical_to_a100": 0.13709677419354838,
+    "f_s_decision_agreement": 0.9852686308492201,
+    "f_p_decision_agreement": 0.9419410745233969
+  },
+  "per_image_stage1_ms": {
+    "estimator_ms": {
+      "mean": 622.5088299435508,
+      "p50": 618.1283920013811,
+      "p95": 631.790831249964
+    },
+    "captioner_ms": {
+      "mean": 2334.8988740134537,
+      "p50": 2325.5948224996246,
+      "p95": 2373.6689742009726
+    }
+  },
+  "power_run": {
+    "vdd_in_mw_mean": 14171.090992478445,
+    "ram_used_mb_mean": 5610.4270776004405,
+    "gpu_load_pct_mean": 70.47881122729774,
+    "gpu_temp_c_mean": 60.59495413685562,
+    "cpu_temp_c_mean": 60.09593670886076,
+    "vdd_in_mw_max": 17675.0,
+    "ram_used_mb_max": 5810.0,
+    "gpu_temp_c_max": 63.343,
+    "n_samples": 5451
+  },
+  "throttle": {
+    "oc_event_delta": {
+      "hwmon2/oc3_event_cnt": 79612,
+      "hwmon2/oc1_event_cnt": 0,
+      "hwmon2/oc2_event_cnt": 0
+    },
+    "throttled": true
+  }
+}

@@ -1,0 +1,1109 @@
+image_path,caption,clip_score
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000004-UAV1-loss.jpg,"The image is an aerial view of a road with multiple lanes. The road has white dashed lines marking the lanes and a solid white line separating the lanes from the sidewalk. On the left side of the road, there are several parked cars in a parking area marked by white lines. The right side of the road is lined",0.2759392261505127
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000004-UAV1-noise.jpg,"The image is an aerial view of a road with multiple lanes. The road has white dashed lines marking the lanes and a solid white line separating the lanes from the sidewalk. There is a bus in the middle lane, moving towards the viewer. On the right side of the road, there is a sidewalk with a few trees",0.27747753262519836
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000020-UAV1.jpg,"The image is an aerial view of a road with multiple lanes. There are two white vehicles on the road, one in each lane. The road is divided by a median strip with some greenery and a sidewalk on the right side. The sidewalk has a few people walking and a bicycle parked near it. On the left",0.30203545093536377
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000046-UAV1.jpg,"The image is an aerial view of a multi-lane road with vehicles on it. The road has multiple lanes, separated by white dashed lines. There are three cars visible:
+
+1. A white car in the left lane.
+2. A white bus in the center lane.
+3. A red fire truck in the right",0.29848712682724
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000065-UAV1.jpg,"The image is an aerial view of a multi-lane road with several vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in the center and two lanes on either side.
+   - There are dashed white lines marking the lanes.
+
+2",0.2970130443572998
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000067-UAV1-loss.jpg,"The image is an aerial view of a multi-lane road with several vehicles and objects visible. Here are the details:
+
+1. **Road**: The road has multiple lanes, separated by white dashed lines. There are at least four lanes in each direction.
+2. **Vehicles**:
+   - A white bus is",0.3067800998687744
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000067-UAV1-noise.jpg,"The image is an aerial view of a multi-lane road with several vehicles and objects visible. Here are the details:
+
+1. **Road**: The road has multiple lanes, separated by white dashed lines. There are at least four lanes in each direction.
+2. **Vehicles**:
+   - A white bus is",0.3067800998687744
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000075-UAV1-loss.jpg,"The image is an aerial view of a multi-lane road with vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two lanes in each direction.
+   - There are white dashed lines marking the lanes.
+
+2. **Vehicles**:
+   -",0.30398255586624146
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000075-UAV1-noise.jpg,"The image is an aerial view of a multi-lane road with vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two lanes in each direction.
+   - There are white dashed lines marking the lanes.
+
+2. **Vehicles**:
+   -",0.30398255586624146
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000076-UAV1.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has multiple lanes, separated by white dashed lines. There are trees and greenery along the sides of the road. The vehicles include cars and a bus. The traffic lights are visible at various points along the road. The",0.29457947611808777
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/23-00000100-UAV1.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has four lanes, with traffic moving in both directions. There are trees and greenery along the sides of the road, and some buildings can be seen in the background. The vehicles include cars and a bus. The road",0.2853662669658661
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/25-00000066-UAV1.jpg,"The image is an aerial view of an urban area featuring a multi-lane road running horizontally across the frame. The road is flanked by greenery on both sides, including trees and well-maintained lawns. On the left side of the road, there is a large building with multiple floors, some of which",0.3337377905845642
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/25-00000125-UAV1.jpg,"The image is an aerial view of an urban area featuring a multi-lane road with a median strip. On the left side of the road, there is a tall building with a flat roof and several air conditioning units installed on the exterior. The building has multiple floors and is surrounded by a parking lot with several cars parked",0.29261094331741333
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/25-00000150-UAV1.jpg,"The image is an aerial view of an urban area featuring a multi-lane road with vehicles on it. On the left side of the road, there is a tall building with a flat roof and several air conditioning units installed. The building has a modern architectural design with large windows. Adjacent to the building, there is",0.2802342176437378
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/25-00000340-UAV1.jpg,"The image is an aerial view of an urban area featuring a multi-lane road with several vehicles, including cars and buses. The road is divided by a median strip with greenery and landscaping. On the left side of the road, there is a building with a rooftop pool and a few other structures. The right side",0.29195648431777954
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/27-00000635-UAV1.jpg,"The image is an aerial view of a multi-lane road with several cars and buildings on either side. The road has multiple lanes, with vehicles moving in both directions. On the left side of the road, there are residential buildings with red roofs and balconies. The buildings are closely packed together, indicating a densely populated",0.24612659215927124
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/28-00000045-UAV1.jpg,"The image is an aerial view of an urban intersection. Here are the key elements:
+
+1. **Roads and Traffic**:
+   - The intersection has multiple lanes, with some lanes having dashed white lines indicating pedestrian crossings.
+   - There is a red bus on the right side of the intersection, moving along the road",0.2972109615802765
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/29-00000450-UAV1.jpg,"The image is an aerial view of an urban intersection with multiple lanes of traffic. Here are the details:
+
+1. **Intersection Layout**:
+   - The intersection has four main lanes, two on each side.
+   - There is a pedestrian crossing with white stripes in the center of the intersection.
+
+2. **Traffic Flow",0.3042478561401367
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/29-00000593-UAV1.jpg,"The image is an aerial view of an urban street scene. Here are the key elements:
+
+1. **Roads and Vehicles**:
+   - There are multiple lanes on the road, with vehicles moving in both directions.
+   - Several cars are parked along the side of the road.
+   - A few cars are driving",0.28562620282173157
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/30-00000415-UAV1.jpg,"The image is an aerial view of a city street scene. Here are the key elements:
+
+1. **Road and Traffic**:
+   - The road has multiple lanes, with vehicles moving in both directions.
+   - There are several cars on the road, including a white car in the foreground and a blue car further back",0.29749447107315063
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000460-UAV1-loss.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights, casting shadows and highlighting the lanes and markings. There is a car in the foreground, positioned in the left lane, with its headlights on. The car appears to be stationary or moving very slowly. 
+
+In the middle",0.302803635597229
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000460-UAV1-noise.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights, casting shadows and highlighting the lanes and markings. There are three vehicles visible:
+
+1. A car in the foreground, positioned in the left lane.
+2. Two bicycles in the middle lane, with one closer to the",0.30486437678337097
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000460-UAV1.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights, casting shadows and highlighting the lanes and markings. There are three vehicles visible:
+
+1. A car in the foreground, positioned in the left lane.
+2. Two bicycles in the middle lane, with one bicycle slightly ahead",0.2962796688079834
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000667-UAV1-loss.jpg,"The image depicts a dark, urban environment at night. The scene is illuminated by artificial lighting, which casts shadows and highlights the textures of the surroundings. There are two individuals visible in the image, both lying on the ground. One person appears to be wearing a white shirt and dark pants, while the other is dressed in",0.2505224347114563
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000667-UAV1-noise.jpg,"The image depicts a dark, urban environment at night. The scene is illuminated by artificial lighting, which casts shadows and highlights the textures of the surroundings. There are two individuals visible in the image, both lying on the ground. One person appears to be wearing a white shirt and dark pants, while the other is dressed in",0.2505224347114563
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000680-UAV1-loss.jpg,"The image depicts a nighttime scene of a road with a chain-link fence running parallel to it. The road is illuminated by streetlights, casting shadows on the pavement. There are three people visible in the image: one person is lying on the ground near the left side of the road, another person is standing near the center",0.2988163232803345
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000680-UAV1-noise.jpg,"The image depicts an aerial view of a street at night. The street is illuminated by streetlights, casting shadows on the road. There are two people visible on the sidewalk, one closer to the left side and another further down the sidewalk. The sidewalk is bordered by a chain-link fence on the right side. The overall",0.3103765547275543
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000700-UAV1-loss.jpg,"The image depicts a nighttime scene of a road with two people walking on it. The road is illuminated by streetlights, and there is a chain-link fence running parallel to the road on one side. The road has yellow lane markings, and the overall lighting is dim, suggesting it is late at night. The people appear",0.27057987451553345
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/39-00000700-UAV1-noise.jpg,"The image depicts a nighttime scene of a road with two people walking on it. The road is illuminated by streetlights, and there is a chain-link fence running parallel to the road on one side. The road has yellow lane markings, and the overall lighting is dim, suggesting it is late at night. The people appear",0.27057987451553345
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/42-00000070-UAV1.jpg,"The image is an aerial view of a multi-lane road with various vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There are traffic lights at intersections, which are currently red.
+   - The road",0.27607405185699463
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/42-00000350-UAV1.jpg,"The image is an aerial view of a city street. The street has multiple lanes, with the leftmost lane being a two-way lane and the rightmost lane being a one-way lane. There are several vehicles on the road, including cars and motorcycles. On the left side of the street, there is a sidewalk with",0.31146377325057983
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/45-00000010-UAV1.jpg,"The image is an aerial view of an urban intersection with multiple lanes and pedestrian crossings. Here are the details:
+
+1. **Road Layout**:
+   - The intersection has multiple lanes, including straight, left-turn, and right-turn lanes.
+   - There are pedestrian crossings marked by white lines on the road.
+
+2.",0.32461017370224
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/45-00000140-UAV1.jpg,"The image is an aerial view of a city intersection. Here are the key elements:
+
+1. **Intersection**: The central focus is a four-way intersection with clearly marked lanes and pedestrian crossings.
+2. **Roads**: There are multiple lanes in each direction, separated by solid lines. The lanes are marked with arrows indicating",0.2998126149177551
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/45-00000318-UAV1.jpg,"The image is an aerial view of an urban intersection. Here are the key elements:
+
+1. **Roads and Crosswalks**: The intersection has multiple lanes with clear lane markings, including arrows indicating direction. There are pedestrian crosswalks marked with white lines.
+
+2. **Vehicles**: Several cars are visible on",0.30662041902542114
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/50-00000383-UAV1.jpg,"The image is an aerial view of a multi-lane road with various vehicles and objects. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There is a median strip with greenery on both sides.
+
+2. **V",0.2596619129180908
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/50-00000600-UAV1.jpg,"The image is an aerial view of an urban street scene. The street has multiple lanes, with vehicles moving in both directions. There is a truck carrying a large load of what appears to be construction materials or debris in the center lane. The surrounding area includes greenery along the sidewalk and some parked cars on the side of",0.3006943464279175
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/51-00000544-UAV1.jpg,"The image is an aerial view of a multi-lane highway with various vehicles on it. The lanes are clearly marked with white dashed lines, and there are directional arrows indicating the flow of traffic. 
+
+1. **Lanes and Traffic Flow:**
+   - There are four lanes in each direction.
+   - The left",0.29838207364082336
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/54-00000486-UAV1.jpg,"The image is an aerial view of a multi-lane road intersection. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction and additional lanes for turning.
+   - There are arrows indicating the direction of traffic flow.
+
+2. **Vehicles",0.26516395807266235
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/54-00000570-UAV1.jpg,"The image is an aerial view of a multi-lane road with various vehicles and infrastructure. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There are lane markings indicating different directions (e.g., straight, left turn,",0.2879684269428253
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/54-00000665-UAV1.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has multiple lanes, including two lanes in each direction and one lane for buses or trams. There are also sidewalks on both sides of the road, with some greenery and trees visible along these sidewalks.
+
+Key elements in",0.27006909251213074
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/58-00000005-UAV1.jpg,"The image depicts a nighttime scene of a city street intersection. The following details can be observed:
+
+1. **Street Layout**: The intersection has multiple lanes, with clear markings indicating the direction of traffic flow. There are pedestrian crosswalks marked by striped lines.
+
+2. **Vehicles**: Several vehicles are present on the",0.30092018842697144
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/58-00000050-UAV1.jpg,"The image depicts a nighttime scene of a parking lot and an adjacent road intersection. The parking lot is illuminated by streetlights, with several cars parked in designated spaces. The road has multiple lanes, marked with yellow lines and directional arrows indicating the flow of traffic. There are trees and bushes along the edges of the parking lot",0.3149991035461426
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/58-00000285-UAV1.jpg,"The image depicts an aerial view of a street at night. The street is illuminated by streetlights and has multiple lanes with clear lane markings. There are several cars parked along the sides of the street, and some are moving. The road is flanked by trees, which are also lit up by the streetlights. The",0.3167075514793396
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/58-00000370-UAV1.jpg,"The image depicts an aerial view of a city street at night. The street is illuminated by streetlights and vehicle headlights, creating a well-lit scene. There are multiple lanes on the road, with vehicles parked along the sides. Trees line both sides of the street, providing some greenery. The road markings include arrows",0.3018946945667267
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/63-00000020-UAV1.jpg,"The image is an aerial view of a city intersection with multiple lanes and traffic signals. Here are the details:
+
+1. **Intersection Layout**:
+   - The intersection has multiple lanes, including two main lanes running horizontally across the image.
+   - There are pedestrian crosswalks marked with white lines and arrows indicating the direction",0.31517109274864197
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/63-00000279-UAV1.jpg,"The image is an aerial view of a multi-lane road with several cars on it. The road has multiple lanes, separated by dashed lines and solid white lines. There are trees lining the left side of the road, and buildings with red roofs on the right side. The buildings have multiple stories and appear to be residential",0.2514267563819885
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/63-00000420-UAV1.jpg,"The image is an aerial view of a multi-lane road with several cars on it. The road has multiple lanes, and there are directional arrows painted on the pavement indicating the direction of traffic flow. The lanes are separated by solid white lines. On the right side of the road, there is a sidewalk with trees planted",0.28798913955688477
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/64-00000230-UAV1.jpg,"The image is an aerial view of a multi-lane road with clear lane markings and directional arrows. The road has four lanes, two in each direction, separated by a solid yellow line. There are white dashed lines on the left side of the lanes, indicating the edges of the road. 
+
+On the right side of",0.2987021803855896
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/64-00000450-UAV1.jpg,"The image is an aerial view of an intersection with multiple lanes and pedestrian crossings. Here are the details:
+
+1. **Road Layout**:
+   - There are four main lanes in each direction, separated by dashed lines.
+   - The lanes are marked with white arrows indicating the direction of traffic flow.
+   - There are",0.3010609447956085
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/65-00000435-UAV1.jpg,"The image is an aerial view of an urban street intersection. Here are the details:
+
+1. **Street Layout**:
+   - The street has multiple lanes, with arrows indicating the direction of traffic flow.
+   - There are two main directions of traffic: one lane going straight and another lane turning left.
+
+2. **",0.2748783528804779
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/65-00000700-UAV1.jpg,"The image is an aerial view of an urban intersection with multiple lanes and crosswalks. Here are the details:
+
+1. **Intersection Layout**:
+   - The intersection has multiple lanes, including two main roads that intersect at right angles.
+   - There are pedestrian crosswalks marked with white lines on both sides of",0.32330361008644104
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/66-00000465-UAV1.jpg,"The image is an aerial view of a street scene with several key elements:
+
+1. **Road and Traffic**:
+   - The road has multiple lanes, with arrows indicating the direction of traffic.
+   - There are several cars on the road, including a turquoise car in the left lane and a black car in the right",0.2891678810119629
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/66-00000520-UAV1.jpg,"The image is an aerial view of a street scene featuring several key elements:
+
+1. **Road and Traffic**: 
+   - The road has multiple lanes, with clear lane markings.
+   - There are several cars parked along the side of the road.
+   - A few cars are driving on the road.
+
+2. **",0.2988579571247101
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/66-00000570-UAV1.jpg,"The image is an aerial view of a street scene featuring several key elements:
+
+1. **Road and Traffic Signs**: The road has multiple lanes, with clear lane markings and directional arrows indicating the flow of traffic. There are also traffic signs visible, including a stop sign near the center of the image.
+
+2. **V",0.2652859687805176
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/69-00000174-UAV1.jpg,"The image is an aerial view of a city street intersection. Here are the key elements described:
+
+1. **Road and Lane Markings**:
+   - The road has multiple lanes, with clear lane markings.
+   - There are pedestrian crosswalks with white stripes.
+
+2. **Vehicles**:
+   - Several",0.33238735795021057
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/69-00000403-UAV1.jpg,"The image is an aerial view of a city street intersection. Here are the key elements described:
+
+1. **Road and Lane Markings**:
+   - The road has multiple lanes, with lane markings clearly visible.
+   - There are pedestrian crosswalks with white stripes indicating where pedestrians can cross.
+
+2. **V",0.31855228543281555
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/69-00000490-UAV1.jpg,"The image is an aerial view of a city street scene. Here are the details:
+
+1. **Street and Road**: The street is divided into multiple lanes with clear lane markings. There are several vehicles, including cars and motorcycles, moving along the road.
+
+2. **Crosswalks**: There are pedestrian crosswalks",0.30409348011016846
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/69-00000550-UAV1.jpg,"The image is an aerial view of a city street scene. Here are the details:
+
+1. **Street and Vehicles**:
+   - The street has multiple lanes, with vehicles moving in both directions.
+   - There are several cars visible on the road, including a blue car in the middle lane and a white car on",0.3094259798526764
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/70-00000100-UAV1.jpg,"The image is an aerial view of a multi-lane road with several cars and bicycles. The road has multiple lanes, with some lanes having arrows indicating the direction of traffic. There are trees and greenery along the sides of the road, and a sidewalk with parked cars on both sides. The scene appears to be in",0.3170916438102722
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/76-00000175-UAV1.jpg,"The image is an aerial view of an urban intersection with several key elements:
+
+1. **Roadways and Traffic**: The intersection has multiple lanes, including a central roundabout. There are various vehicles, including cars and trucks, moving along the roads and in the roundabout.
+2. **Roundabout**: The central feature",0.31842127442359924
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/76-00000420-UAV1.jpg,"The image is an aerial view of an urban intersection with several key elements:
+
+1. **Roads and Traffic**: The intersection has multiple lanes, including a central roundabout. There are cars and trucks moving along the roads, indicating active traffic.
+2. **Roundabout**: The central feature is a roundabout with a",0.31119129061698914
+AirCopBench_Data/Real_2_UAVs/Samples/UAV1/78-00000300-UAV1.jpg,"The image is an aerial view of a busy urban intersection. Here are the key elements:
+
+1. **Roads and Traffic**:
+   - The intersection has multiple lanes, with vehicles moving in various directions.
+   - There are several cars and a bus on the roads.
+   - Some vehicles are stopped at the intersection",0.3299364149570465
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000004-UAV2-loss.jpg,"The image is a black and white aerial view of a street scene. The street is lined with trees on both sides, and there are buildings visible in the background. The sidewalk is made of concrete and has a few people walking along it. There are also some vehicles parked along the street. The overall scene appears to be",0.2268112748861313
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000004-UAV2-noise.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has multiple lanes, and there are trees and greenery along the sides. There are also buildings visible in the background. The vehicles include cars and a bus. The road appears to be well-maintained, and the",0.3016175925731659
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000020-UAV2.jpg,"The image is an aerial view of a multi-lane road with various vehicles and pedestrians. Here are the details:
+
+1. **Road and Lanes**:
+   - The road has multiple lanes, including a left-turn lane on the far left.
+   - There are white dashed lines marking the lanes.
+
+2. **",0.3092208206653595
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000046-UAV2.jpg,"The image is an aerial view of a multi-lane road with vehicles and pedestrians. Here are the details:
+
+1. **Road and Lanes**:
+   - The road has multiple lanes, including two lanes in each direction.
+   - There are white dashed lines marking the lanes.
+
+2. **Vehicles**:",0.3143237233161926
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000065-UAV2.jpg,"The image is an aerial view of a multi-lane road with several vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There is a pedestrian crossing on the right side of the image.
+
+2. **",0.29202383756637573
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000067-UAV2-loss.jpg,"The image is a black and white aerial view of a residential area. The scene includes several houses with visible windows, a sidewalk, and a fence. There are trees lining the sidewalk, and a person is walking on the sidewalk near one of the houses. The overall setting appears to be a quiet neighborhood during daylight hours.",0.234903484582901
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000067-UAV2-noise.jpg,"The image is an aerial view of a multi-lane road with several vehicles and pedestrians. Here are the details:
+
+1. **Road and Vehicles**:
+   - The road has multiple lanes, with vehicles moving in both directions.
+   - There are at least three lanes in each direction, separated by dashed lines.",0.29971179366111755
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000075-UAV2-loss.jpg,"The image is a black and white aerial view of a residential area. The scene includes a building with multiple windows, a sidewalk, and several trees. There are people walking on the sidewalk near the building. The overall environment appears to be a quiet neighborhood with well-maintained lawns and pathways.",0.22818344831466675
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000075-UAV2-noise.jpg,"The image is an aerial view of a multi-lane road with several vehicles and traffic lights. Here are the details:
+
+1. **Road and Vehicles**:
+   - The road has multiple lanes, with vehicles moving in both directions.
+   - There are several cars and trucks on the road.
+   - One car is",0.30182981491088867
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000076-UAV2.jpg,"The image is an aerial view of a multi-lane road with various vehicles and pedestrians. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There are lane markings indicating the direction of traffic.
+
+2. **Vehicles**",0.29963231086730957
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/23-00000100-UAV2.jpg,"The image depicts an aerial view of a multi-lane road with various vehicles and pedestrians. Here is a detailed description:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in the center and two lanes on either side.
+   - There are clear lane markings indicating the direction of",0.2840844392776489
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/25-00000066-UAV2.jpg,"The image is an aerial view of a multi-lane road with several cars and a bus moving along it. The road is divided into multiple lanes, with clear lane markings and directional arrows indicating the flow of traffic. On the left side of the road, there is a sidewalk with a few parked cars and a green area",0.2935797870159149
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/25-00000125-UAV2.jpg,"The image is an aerial view of a city street. The street has multiple lanes, with vehicles moving in both directions. There are trees and greenery along the sides of the road, and a sidewalk runs parallel to the street. On the right side of the image, there is a landscaped area with various plants and",0.2924345135688782
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/25-00000150-UAV2.jpg,"The image is an aerial view of a multi-lane road with several cars and vehicles moving along it. The road has multiple lanes, separated by dashed lines, and there are traffic signs indicating direction and lane changes. The road is lined with trees and greenery on both sides, and there are sidewalks adjacent to the road",0.29483237862586975
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/25-00000340-UAV2.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has multiple lanes, including a left-turn lane and a right-turn lane. There are also pedestrian sidewalks on both sides of the road. The road is lined with trees and greenery, and there are some buildings visible at",0.2823808789253235
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/27-00000635-UAV2.jpg,"The image is an aerial view of a multi-lane road with vehicles on it. The road has four lanes in each direction, separated by a median strip with greenery. On the left side of the road, there is a sidewalk lined with trees and streetlights. On the right side, there is another sidewalk also",0.2844471335411072
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/28-00000045-UAV2.jpg,"The image is an aerial view of an urban street scene. The road is divided into multiple lanes, with vehicles visible on the road and in the parking lot adjacent to the road. The street is lined with trees and buildings, including residential and commercial structures. There are traffic lights at intersections, and the area appears to be",0.27815085649490356
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/29-00000450-UAV2.jpg,"The image is an aerial view of an urban intersection with multiple lanes of traffic. Here are the details:
+
+1. **Road Layout**:
+   - The intersection has four main lanes, two in each direction.
+   - There are pedestrian crosswalks marked with white stripes.
+   - A median island separates the lanes,",0.31244760751724243
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/29-00000593-UAV2.jpg,"The image is an aerial view of an urban intersection with multiple lanes of traffic. Here are the details:
+
+1. **Roads and Lanes**:
+   - There are four main roads converging at the intersection.
+   - The roads are marked with white dashed lines indicating lanes.
+   - There are pedestrian crosswalk",0.29597118496894836
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/30-00000415-UAV2.jpg,"The image is an aerial view of an urban intersection. Here are the key elements:
+
+1. **Roads and Vehicles**:
+   - There are multiple lanes of traffic on the main road, with vehicles moving in both directions.
+   - The intersection has a pedestrian crossing with a few people visible.
+   - There are",0.30224546790122986
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000460-UAV2-loss.jpg,"The image is extremely dark and lacks clear details, making it difficult to discern specific objects or features. The central area of the image is almost entirely black, with only faint outlines visible on the left and right edges. There appears to be some indistinct shapes and possibly a light source in the upper right corner, but",0.26729393005371094
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000460-UAV2-noise.jpg,"The image depicts a nighttime scene on a multi-lane road with vehicles in motion. The road is illuminated by streetlights and vehicle headlights, creating a dynamic and somewhat blurred effect due to the movement of the cars. The lanes are clearly marked with yellow lines, and there are trees visible on the left side of the road",0.2530479431152344
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000460-UAV2.jpg,"The image is an aerial view of a road at night. The road has multiple lanes, with vehicles visible in the distance. There are several cars parked along the side of the road, and a few people walking on the sidewalk. The streetlights are on, illuminating parts of the road and sidewalks. The overall scene",0.29280948638916016
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000667-UAV2-loss.jpg,"The image appears to be a composite of two vertical sections, each containing a dark, almost black background with some faint, indistinct shapes and possibly text or symbols. The left section shows a partial view of what seems to be a vehicle's interior, including a steering wheel and part of the dashboard. The right section",0.25090882182121277
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000667-UAV2-noise.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights, creating a pattern of light and shadow. There are two vehicles visible: one in the left lane and another in the right lane. Both vehicles have their headlights on, casting light onto the road surface. The surrounding area",0.29822343587875366
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000680-UAV2-loss.jpg,"The image appears to be a nighttime scene with minimal lighting, possibly taken from a vehicle or a camera mounted on a moving object. The road is visible with lane markings and a yellow line running parallel to the center of the road. There are some buildings or structures on either side of the road, but they are not clearly",0.26903167366981506
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000680-UAV2-noise.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights, which cast a yellowish glow on the asphalt. There are several vehicles visible, with their headlights and taillights creating streaks of light as they move along the road. The lanes are clearly marked with white lines",0.26660725474357605
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000700-UAV2-loss.jpg,"The image appears to be a composite of multiple frames, likely taken from a video or a series of photographs. The overall scene is dark and somewhat abstract, with horizontal lines that create a sense of depth and movement. The lines vary in color, including shades of black, blue, and yellow, and they are arranged in",0.30580568313598633
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/39-00000700-UAV2-noise.jpg,"The image depicts a nighttime scene on a multi-lane road. The road is illuminated by streetlights and vehicle headlights, creating a contrast between the dark sky and the brightly lit road. There are several vehicles visible, including cars and possibly a truck, moving along the road. The road has multiple lanes, with clear lane",0.28494173288345337
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/42-00000070-UAV2.jpg,"The image is an aerial view of a city street scene. Here are the details:
+
+1. **Road and Vehicles**:
+   - The road has multiple lanes, with vehicles moving in both directions.
+   - There are several cars on the road, including a white car, a red car, and a bus.",0.275032103061676
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/42-00000350-UAV2.jpg,"The image is an aerial view of a city street scene. Here are the details:
+
+1. **Street Layout**:
+   - The street has multiple lanes, with clear lane markings.
+   - There are traffic signs indicating directions and lane usage.
+
+2. **Vehicles**:
+   - Several cars are parked along the",0.29607102274894714
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/45-00000140-UAV2.jpg,"The image is an aerial view of a busy urban intersection. Here are the key elements:
+
+1. **Roads and Crosswalks**: The intersection has multiple roads with clearly marked crosswalks. There are pedestrian crossings at various points, including the main intersection and smaller intersections.
+
+2. **Vehicles**: Several cars",0.3049672842025757
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/45-00000318-UAV2.jpg,"The image is an aerial view of a city street intersection. The scene includes multiple lanes of traffic, with cars and trucks moving along the roads. There are pedestrian crossings marked by white lines on the road. The buildings surrounding the intersection have red roofs, and there are various shops and businesses visible along the street. The area",0.3014894723892212
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/50-00000383-UAV2.jpg,"The image is an aerial view of a multi-lane road with various vehicles and infrastructure. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There are also two smaller lanes on the right side of the road, likely for",0.2911115884780884
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/50-00000600-UAV2.jpg,"The image is an aerial view of a multi-lane road with several vehicles on it. The road has multiple lanes, including two main lanes in each direction and additional lanes for traffic flow. There are trees and greenery along the sides of the road, and buildings can be seen on the right side. The vehicles are",0.3043307662010193
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/51-00000544-UAV2.jpg,"The image is an aerial view of a multi-lane road with various vehicles and structures. Here are the details:
+
+1. **Road Layout**:
+   - The road has multiple lanes, including two main lanes in each direction.
+   - There are also two smaller lanes on the right side, possibly for buses or other",0.2996692657470703
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/54-00000486-UAV2.jpg,"The image is an aerial view of a city street intersection. Here are the key elements:
+
+1. **Roads and Vehicles**:
+   - The main road has multiple lanes, with vehicles including cars and buses moving in both directions.
+   - There are traffic lights at various intersections, ensuring orderly traffic flow.
+
+2.",0.287609338760376
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/54-00000570-UAV2.jpg,"The image is an aerial view of a city street intersection. Here are the key elements described:
+
+1. **Roads and Traffic**:
+   - The main road has multiple lanes, with vehicles including cars and buses moving in both directions.
+   - There are traffic lights at various intersections, indicating controlled traffic flow.",0.26694148778915405
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/54-00000665-UAV2.jpg,"The image is an aerial view of a multi-lane road with various vehicles, including cars and buses. The road is divided into multiple lanes by white dashed lines. On the left side of the road, there is a green overpass with a large signboard displaying Chinese text. The right side of the road has a",0.2831563651561737
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/58-00000005-UAV2.jpg,"The image depicts a nighttime urban scene with multiple vehicles on a multi-lane road. The street is well-lit by streetlights and vehicle headlights, creating a clear view of the road markings and lanes. There are several cars positioned at various points along the road, some stopped at a crosswalk while others are in motion",0.30266597867012024
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/58-00000050-UAV2.jpg,"The image depicts a nighttime urban scene viewed from above, likely captured by an aerial drone or similar technology. The street is illuminated by artificial lighting, with several cars visible on the road and at intersections. Here are the key elements described:
+
+1. **Street Layout**:
+   - The street has multiple lanes, with clear",0.3251277208328247
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/58-00000285-UAV2.jpg,"The image depicts a nighttime urban street scene captured from an aerial perspective. The street is illuminated by streetlights and vehicle headlights, creating a well-lit path through the darkness. The road has multiple lanes, with arrows indicating traffic directions. There are several vehicles on the road, including cars and buses, moving in both directions",0.31644004583358765
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/58-00000370-UAV2.jpg,"The image depicts a nighttime urban street scene captured from an elevated perspective, likely from a drone or similar aerial device. The street is illuminated by streetlights and vehicle headlights, creating a well-lit path through the darkness. 
+
+Key elements in the image include:
+1. **Street Layout**: The road has multiple lanes,",0.3120152950286865
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/63-00000020-UAV2.jpg,"The image is an aerial view of an urban intersection with multiple lanes and traffic signals. Here are the details:
+
+1. **Intersection Layout**:
+   - The intersection has multiple lanes, including two main roads that intersect at right angles.
+   - There are pedestrian crosswalks marked with white lines.
+
+2. **Traffic",0.28802791237831116
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/63-00000279-UAV2.jpg,"The image is an aerial view of a multi-lane road flanked by residential buildings. The road has four lanes, with traffic moving in both directions. There are several cars visible on the road, including a green car, a white car, and a black car. The buildings on either side of the road have red",0.30073800683021545
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/63-00000420-UAV2.jpg,"The image is an aerial view of a city street scene. The street has multiple lanes, with vehicles visible on the road. There are buildings on both sides of the street, featuring red-tiled roofs and white walls. The sidewalks are lined with trees and some greenery. Street signs are present at various points along the",0.26968473196029663
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/64-00000230-UAV2.jpg,"The image is an aerial view of a city street. The street has multiple lanes, with arrows indicating the direction of traffic flow. There are buildings on both sides of the street, with red roofs and white walls. The buildings have balconies and air conditioning units. There are also trees lining the sidewalk. A few cars",0.2898103594779968
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/64-00000450-UAV2.jpg,"The image is an aerial view of an urban intersection. Here are the key elements:
+
+1. **Roads and Crosswalks**: The intersection has multiple lanes with clear lane markings, including arrows indicating direction of traffic flow. There are pedestrian crosswalks marked with white lines.
+
+2. **Vehicles**: Several vehicles",0.3100149631500244
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/65-00000435-UAV2.jpg,"The image is an aerial view of an urban street scene. The street is divided into multiple lanes with clear lane markings, and there are several vehicles, including cars and a bus, moving along the road. On the right side of the street, there is a tennis court surrounded by greenery. The surrounding area includes buildings",0.29742431640625
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/65-00000700-UAV2.jpg,"The image is an aerial view of an urban intersection. Here are the key elements:
+
+1. **Roads and Traffic**:
+   - The intersection has multiple lanes, with arrows indicating the direction of traffic.
+   - Several cars are visible on the roads, including a yellow bus in the center of the intersection.",0.30865976214408875
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/66-00000465-UAV2.jpg,"The image is an aerial view of a city street scene. Here are the key elements described:
+
+1. **Street and Traffic**:
+   - A multi-lane road with clear lane markings.
+   - Several cars are visible on the road, including a green car in the middle lane and a white car in the far",0.311894953250885
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/66-00000520-UAV2.jpg,"The image is an aerial view of an urban street scene. Here are the key elements described:
+
+1. **Street and Road Markings**:
+   - The road has multiple lanes, with clear lane markings.
+   - There are arrows indicating the direction of traffic flow.
+
+2. **Vehicles**:
+   - Several",0.3091983199119568
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/66-00000570-UAV2.jpg,"The image is an aerial view of a city street scene. Here are the key elements:
+
+1. **Road and Traffic**: 
+   - A multi-lane road with clear lane markings.
+   - Several cars are parked along the sides of the road.
+   - A few vehicles are moving on the road.
+
+2.",0.3097935914993286
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/69-00000174-UAV2.jpg,"The image is an aerial view of a city street intersection. Here are the key elements described:
+
+1. **Road and Lane Markings**:
+   - The road has multiple lanes, with clear lane markings.
+   - There are pedestrian crosswalks with white stripes.
+
+2. **Vehicles**:
+   - Several",0.33238735795021057
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/69-00000490-UAV2.jpg,"The image is an aerial view of an urban street scene. The street is divided into lanes with visible lane markings, and there are several vehicles on the road. On either side of the street, there are buildings with different architectural styles. The buildings on the left side have a more traditional design with red roofs and white walls",0.2974518835544586
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/69-00000550-UAV2.jpg,"The image is an aerial view of an urban area featuring a multi-lane road with vehicles on it. The road is flanked by buildings on both sides, including residential and commercial structures. There are several cars visible on the road, indicating moderate traffic. 
+
+On the left side of the road, there are buildings with",0.286489337682724
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/70-00000100-UAV2.jpg,"The image is an aerial view of a city street scene. The street is wide and divided into multiple lanes, with vehicles moving in both directions. On the left side of the street, there is a large building with a modern architectural design, featuring large glass windows and a prominent sign. Adjacent to this building, there",0.2596929669380188
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/76-00000175-UAV2.jpg,"The image is an aerial view of a city intersection with multiple lanes and traffic signals. Here are the details:
+
+1. **Intersection Layout**:
+   - The intersection has multiple lanes, including two main roads that intersect at right angles.
+   - There are pedestrian crosswalks marked on the road surfaces.
+
+2. **",0.30873674154281616
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/76-00000420-UAV2.jpg,"The image is an aerial view of a roundabout intersection in an urban area. Here are the details:
+
+1. **Roundabout**:
+   - The roundabout is centrally located and has a landscaped area with greenery, including grass, bushes, and possibly small trees.
+   - The roundabout is surrounded by",0.32264387607574463
+AirCopBench_Data/Real_2_UAVs/Samples/UAV2/78-00000300-UAV2.jpg,"The image is an aerial view of a busy urban intersection. Here are the key elements:
+
+1. **Intersection Layout**:
+   - The intersection has multiple lanes, including two main roads that intersect at right angles.
+   - There are pedestrian crosswalks marked with white lines and arrows indicating the direction of traffic flow.",0.3176790177822113
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_002.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street and Road Markings**: The road has multiple lanes, with visible lane markings and a pedestrian crossing marked by white stripes.
+
+2. **Trees**: There are several trees along the sides of the street, providing greenery and shade",0.3094436228275299
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_009.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street**: The central focus is a two-lane road with a pedestrian crossing marked by white stripes. The road appears to be made of asphalt and has yellow lane dividers.
+
+2. **Trees**: There are multiple trees along the",0.3161056935787201
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_028.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street**: The main feature is a two-lane road with a pedestrian crossing marked by white stripes. The road appears to be made of asphalt and has yellow lane dividers.
+
+2. **Trees**: There are multiple trees along the",0.31241893768310547
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_037.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street and Crosswalk**: The central focus is a two-lane road with a crosswalk in the middle. The crosswalk has white stripes, indicating it is designated for pedestrian crossing.
+
+2. **Trees and Vegetation**: On",0.3095581531524658
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_053.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street**: The central focus is a two-lane road with white and yellow lane markings.
+2. **Crosswalk**: A crosswalk is visible in the middle of the road, marked by black and white stripes.
+3. **",0.293712317943573
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_054.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street and Road Markings**: The road is divided into lanes by white dashed lines, and there is a pedestrian crossing marked by a striped crosswalk. The road surface appears to be asphalt.
+
+2. **Trees and Vegetation**:",0.31039321422576904
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV1/UAV1_frame_081.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street**: The central focus is a two-lane road with a pedestrian crossing marked by white stripes. The road appears to be made of asphalt and has yellow dividing lines.
+
+2. **Trees**: There are multiple trees lining both sides",0.3081373870372772
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_002.jpg,"The image depicts an overhead view of a street lined with trees on both sides. The street is divided by a median, and there are visible lane markings on the road. The trees are lush and green, creating a canopy over the street. The sidewalk is visible on either side of the street, and there is a building",0.30772659182548523
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_009.jpg,"The image depicts an overhead view of a street lined with trees on both sides. The street is divided into two lanes by a central divider, and there are no visible vehicles or pedestrians in the scene. The trees are lush and green, creating a tunnel-like effect as they frame the street. The ground appears to be paved",0.3417338728904724
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_028.jpg,"The image depicts an overhead view of a road flanked by lush green trees on both sides. The road is divided into multiple lanes, with visible lane markings and a pedestrian sidewalk on the right side. The trees are dense and appear to be well-maintained, creating a tunnel-like effect as they stretch outwards from",0.3168181777000427
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_037.jpg,"The image depicts an overhead view of a street lined with trees. The street is divided by a median, and the trees on either side of the road create a tunnel-like effect. The trees have dense foliage, and their shadows stretch across the road, indicating that the photo was taken during daylight hours. The pavement is clean",0.30630484223365784
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_053.jpg,"The image depicts an aerial view of a street lined with trees on both sides. The street is divided into two lanes by a central divider, and there is a bicycle in the middle lane. The trees are lush and green, creating a tunnel-like effect as they frame the street. The sidewalk is visible at the bottom of",0.33031126856803894
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_054.jpg,"The image depicts a street scene viewed from above, looking down at the road and the surrounding area. The road is lined with trees on both sides, creating a tunnel-like effect. The trees have dense foliage, and their shadows stretch across the road, indicating that it is likely daytime. The road has multiple lanes, separated",0.3282194137573242
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV2/UAV2_frame_081.jpg,"The image depicts an overhead view of a street lined with trees on both sides. The street is divided into two lanes by a central divider, and there are no visible vehicles or pedestrians in the scene. The trees are lush and green, creating a tunnel-like effect as they frame the street. The sidewalk on either side of",0.33723771572113037
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_002.jpg,"The image depicts a street scene with two parallel lanes of asphalt. The road is flanked by greenery on both sides, including trees and bushes. The shadows cast by the trees indicate that the sun is positioned to the left of the frame. The overall lighting suggests it is daytime. There are no visible vehicles or pedestrians",0.3176378309726715
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_009.jpg,"The image depicts a street scene with two parallel lanes of asphalt. The road is flanked by greenery on both sides, including trees and bushes. The shadows of the trees are cast onto the road, indicating that the sun is positioned at a low angle, possibly during early morning or late afternoon. The overall lighting suggests",0.30978167057037354
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_028.jpg,"The image depicts a street scene with a road running horizontally across the center. The road is flanked by greenery on both sides, including trees and bushes. The shadows of the trees are cast onto the road, indicating that the sun is positioned at a low angle, possibly during sunrise or sunset. The overall lighting suggests",0.3220486044883728
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_037.jpg,"The image depicts a street scene with a bicycle parked on the side of the road. The street is lined with trees and bushes, creating a green, leafy environment. The road has multiple lanes, and there are white lines marking the lanes. The shadows of the trees are cast on the road, indicating that the sun",0.33729520440101624
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_053.jpg,"The image depicts a road with multiple lanes, surrounded by lush greenery on both sides. The road is lined with trees and bushes, creating a tunnel-like effect as the perspective is from above. The shadows of the trees are cast onto the road, indicating that the photo was taken during daylight hours. The road appears to",0.2930029034614563
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_054.jpg,"The image depicts a street scene with two parallel roads separated by a median strip. The road surface is asphalt, and there are white lane markings visible. The sides of the road are lined with greenery, including trees and bushes, which cast shadows on the road due to the sunlight. The overall lighting suggests it is daytime",0.3048122823238373
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_001/UAV3/UAV3_frame_081.jpg,"The image depicts a road with two lanes, flanked by greenery on both sides. The road is lined with trees and bushes, creating a tunnel-like effect. There is a small object, possibly a drone or a flying device, hovering in the center of the road. The shadows of the trees are cast onto the",0.3432605564594269
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV1/UAV1_frame_027.jpg,"The image depicts a 3D rendering of a modern cityscape with a prominent green helipad in the foreground. The helipad is circular and features white markings indicating cardinal directions (N, E, S, W) and a yellow border. The surrounding area includes various high-rise buildings, some with reflective glass",0.3723568320274353
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV1/UAV1_frame_038.jpg,"The image depicts a 3D rendering of an urban environment with a prominent green helipad in the foreground. The helipad is circular and has white markings indicating directions, specifically ""180"" and ""08T."" The surrounding area includes various high-rise buildings, some with blue and white facades",0.3858344554901123
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV1/UAV1_frame_058.jpg,"The image depicts a 3D-rendered urban environment with a focus on a large, circular green helipad located in the center of the scene. The helipad is marked with white and yellow lines and has the number ""180"" prominently displayed at the top. Surrounding the helipad is",0.37645423412323
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV2/UAV2_frame_018.jpg,"The image depicts a futuristic cityscape with a prominent feature: a large, circular helipad located on the top of a tall building. The helipad is green with a yellow border and has the letter ""H"" in white at its center. Surrounding the helipad is a transparent, geometric structure that",0.35192814469337463
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV2/UAV2_frame_027.jpg,"The image depicts a futuristic cityscape with a prominent feature: a large, circular helipad located on the rooftop of a tall building. The helipad is marked with the letters ""H"" and ""T80,"" indicating it is designated for helicopter landings and takeoffs. The surrounding area includes various high",0.3315693736076355
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV2/UAV2_frame_044.jpg,"The image depicts a futuristic cityscape with a prominent feature: a large, circular helipad located on the roof of a tall building. The helipad is marked with the letter ""H"" and has concentric circles with the numbers ""180"" and ""080"" indicating cardinal directions. The",0.34742143750190735
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV2/UAV2_frame_065.jpg,"The image depicts a futuristic cityscape with a prominent, modern building structure at the center. The central building features a large, circular landing pad marked with the letter ""H"" and the numbers ""180"" on both sides. This landing pad is surrounded by a transparent, geometric framework that appears to be part of",0.3455337882041931
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_013.jpg,"The image depicts a modern urban landscape with several high-rise buildings. The foreground features a large, futuristic-looking structure with a glass and steel exterior, topped by a green helipad marked with the letter ""H"" and the number ""180."" This structure appears to be part of a larger complex or office building",0.3097909688949585
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_027.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings are predominantly glass and steel, featuring a contemporary architectural design. In the foreground, there is a large, circular helipad with a green surface and white markings, indicating it is designated for helicopter landings",0.3215488791465759
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_034.jpg,"The image depicts a futuristic cityscape with several tall buildings, including a prominent skyscraper in the foreground. The skyscraper has a unique design with a glass facade and a helipad on its rooftop. The surrounding area includes green spaces, roads, and other smaller buildings. The overall scene is modern and urban, with",0.3007524609565735
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_037.jpg,"The image depicts a modern urban landscape with several high-rise buildings. The central focus is on a large, futuristic-looking building with a unique geometric design. This building features a glass facade and a prominent helipad on its rooftop, marked with concentric circles and the letter ""H."" Surrounding this building are other tall",0.29107487201690674
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_038.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings have a contemporary architectural style with glass facades and intricate designs. In the foreground, there is a large, circular green area with a helipad marked ""H"" and a yellow border. This area",0.33293575048446655
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_044.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings have a contemporary architectural style with glass facades and intricate designs. In the foreground, there is a large, open area with greenery, possibly a park or a landscaped space. A prominent feature in",0.2877216637134552
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_045.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings have a contemporary architectural style with glass facades and geometric designs. In the foreground, there is a large, circular helipad with a green surface and white markings, indicating it is designed for helicopter land",0.3312235474586487
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_058.jpg,"The image depicts a modern urban landscape with several high-rise buildings. The central focus is on a large, futuristic-looking structure that appears to be a skyscraper or office building. This building has a unique design with a glass facade and a geometric pattern. Adjacent to it is a circular green area with concentric circles,",0.3080967664718628
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_061.jpg,"The image depicts a modern urban landscape with several high-rise buildings. The central focus is on a large, futuristic-looking building with a unique geometric design, featuring a combination of glass and metal elements. This building has a prominent helipad on its rooftop, marked by concentric circles in green and yellow. Surrounding the",0.31120163202285767
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_065.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings have a contemporary architectural style, featuring glass facades and geometric designs. In the foreground, there is a large, circular helipad with a green surface and white markings, indicating it is designed for helicopter",0.3341813385486603
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_066.jpg,"The image depicts a futuristic cityscape with several tall buildings, including skyscrapers and a large, uniquely designed structure in the foreground. The buildings have a modern architectural style with glass facades and intricate designs. The foreground features a large, circular landing pad with concentric circles and the number ""180"" prominently",0.3031013607978821
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_002/UAV3/UAV3_frame_074.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The buildings have a contemporary architectural style with glass facades and geometric designs. In the foreground, there is a large, circular green helipad with concentric circles and the letter ""H"" in the center,",0.33301275968551636
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_012.jpg,"The image depicts an urban street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by white dashed lines, and there are traffic lights at the intersection. The traffic lights are red, yellow, and green.
+2. **Crosswalks**: There are multiple crosswalks",0.21264296770095825
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_015.jpg,"The image depicts an urban street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by white dashed lines, and there are traffic lights at the intersection. The traffic lights are red, yellow, and green.
+2. **Crosswalks**: There are multiple crosswalks",0.20622768998146057
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_018.jpg,"The image depicts an overhead view of a city street intersection. The scene includes several key elements:
+
+1. **Roadways and Crosswalks**: 
+   - There are multiple lanes of traffic, separated by dashed yellow lines.
+   - White crosswalks are visible at the intersections, indicating pedestrian crossings.
+
+2. **",0.24160200357437134
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_029.jpg,"The image depicts an urban street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by dashed yellow lines, and there are traffic lights at the intersection. The traffic lights are red, yellow, and green.
+
+2. **Crosswalks**: There are white crosswalk markings",0.21579912304878235
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_031.jpg,"The image depicts an urban street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by white dashed lines, and there are traffic lights at intersections. The traffic lights are red, yellow, and green, indicating different phases of the traffic signal.
+
+2. **Crosswalks",0.20761825144290924
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_048.jpg,"The image depicts a street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by white dashed lines, and there are traffic lights at the intersection. The traffic lights are red, yellow, and green.
+2. **Crosswalks**: There are multiple crosswalks marked",0.2099088579416275
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_053.jpg,"The image depicts an aerial view of a city street with several key elements:
+
+1. **Roadway**: The main road is divided into two lanes, each marked with yellow dashed lines. There is a pedestrian crossing on the right side of the image, indicated by white stripes.
+
+2. **Trees**: On both sides of",0.23743873834609985
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_059.jpg,"The image depicts a street scene with several key elements:
+
+1. **Road and Traffic Lights**: The road is divided into lanes by yellow dashed lines, and there are traffic lights at the intersection. The traffic lights are red, green, and yellow.
+2. **Crosswalks**: There are multiple crosswalks marked",0.20733234286308289
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_061.jpg,"The image depicts a wide, straight road with multiple lanes, flanked by trees on both sides. The road is divided into two lanes in each direction, separated by a median strip that has a grassy area and a sidewalk. There are traffic lights at the intersection, with one set showing green and another set showing red",0.233506977558136
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV1/UAV1_frame_091.jpg,"The image depicts a wide, straight road with multiple lanes, flanked by trees on both sides. The road is marked with white dashed lines and solid lines, indicating lane boundaries. There are pedestrian crosswalks painted in white stripes on the road surface. Traffic lights are visible at various points along the road, with one",0.20403993129730225
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_012.jpg,"The image depicts a well-maintained urban street scene with several key elements:
+
+1. **Street and Sidewalk**: The street is paved with asphalt, and there is a sidewalk running parallel to it. The sidewalk is bordered by a curb and has a pedestrian crossing marked with white stripes.
+
+2. **Trees and",0.24418026208877563
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_015.jpg,"The image depicts a well-maintained urban street scene with several key elements:
+
+1. **Street and Sidewalk**: The street is paved with asphalt, and there is a sidewalk running parallel to it on the right side. The sidewalk is bordered by a curb.
+
+2. **Trees and Bushes**: Along the",0.2555435299873352
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_018.jpg,"The image depicts a well-maintained urban street scene with several key elements:
+
+1. **Street and Sidewalk**: The street is paved with asphalt, and there is a sidewalk on the right side of the image. The sidewalk is bordered by a curb and has a smooth, clean appearance.
+
+2. **Trees",0.2441082000732422
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_029.jpg,"The image depicts a well-maintained urban street scene with a series of trees lining both sides of the road. The trees have lush green foliage and are evenly spaced, creating a uniform and aesthetically pleasing row. The road is paved with asphalt and has a pedestrian sidewalk on one side, which is bordered by a",0.23122034966945648
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_031.jpg,"The image depicts a well-maintained urban landscape featuring a pedestrian path lined with trees and shrubs. The path is paved with light-colored tiles, and the surrounding area includes a variety of greenery, including bushes and small trees. The trees have dense foliage, and the overall scene appears to be in a park or",0.2672199308872223
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_036.jpg,"The image depicts a well-maintained urban street scene with several key elements:
+
+1. **Street and Sidewalk**: The street is paved with asphalt, and there is a sidewalk on the right side. The sidewalk is bordered by a curb and has a pedestrian crossing marked with white stripes.
+
+2. **Trees and",0.24084365367889404
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_048.jpg,"The image depicts an urban street scene with a focus on a sidewalk and a crosswalk. The sidewalk is lined with neatly trimmed bushes or hedges, which are green and appear to be well-maintained. The street is paved with asphalt, and there is a pedestrian crossing marked by white stripes. The background features tall",0.24993187189102173
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_053.jpg,"The image depicts an urban scene with a well-maintained sidewalk lined with greenery. The sidewalk is paved with a combination of concrete and brick, and it features a series of large, bushy plants or hedges that form a tunnel-like structure in the center. These plants are lush and green, indicating they are",0.2552662491798401
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_059.jpg,"The image depicts an urban street scene with a well-maintained sidewalk and a pedestrian path. The sidewalk is lined with neatly trimmed bushes and trees, creating a green corridor. The path is paved with a combination of concrete and red bricks, and there is a crosswalk visible on the left side of the image. The",0.24461309611797333
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_061.jpg,"The image depicts a well-maintained urban street scene with several key elements:
+
+1. **Street and Sidewalk**: The street is paved with asphalt, and there is a sidewalk on the right side. The sidewalk is bordered by a curb and has a pedestrian crossing marked with white stripes.
+
+2. **Trees and",0.23859192430973053
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_062.jpg,"The image depicts an urban street scene with a well-maintained sidewalk and a pedestrian path. The sidewalk is lined with neatly trimmed bushes and trees, creating a green corridor. The path curves gently to the right, with the bushes forming a natural barrier along the edge. 
+
+In the background, there are tall buildings,",0.2797548174858093
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_075.jpg,"The image depicts an urban street scene with a well-maintained sidewalk and a tree-lined avenue. The sidewalk is paved with light-colored tiles, and there is a pedestrian crossing marked by white stripes on the road. The trees are evenly spaced along the sidewalk, with their branches forming a canopy overhead. The foliage appears lush",0.25429537892341614
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_082.jpg,"The image depicts a well-maintained urban landscape featuring a series of trees planted along a sidewalk. The trees have lush green foliage and are evenly spaced, creating a uniform and aesthetically pleasing row. The sidewalk is paved with light-colored bricks, and there is a pedestrian crossing marked by white stripes on the road surface",0.2345941811800003
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_087.jpg,"The image depicts a well-maintained urban landscape featuring a series of trees and greenery along a paved pathway. The trees have lush, green foliage and are evenly spaced along the path, creating a natural barrier between the sidewalk and the road. The pathway is made of concrete and has a smooth surface, with a pedestrian",0.26622363924980164
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV2/UAV2_frame_091.jpg,"The image depicts a well-maintained urban street scene with a series of trees planted in a row along the sidewalk. The trees have lush green foliage and are evenly spaced, creating a uniform and aesthetically pleasing line. The sidewalk is paved with a combination of light-colored tiles and darker bricks, providing a clean and",0.25045835971832275
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_012.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street is paved with asphalt.
+   - There is a sidewalk on both sides of the street.
+
+2. **Trees and Plants**:
+   - There are several trees and plants",0.2849220335483551
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_015.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street and Sidewalk**: The foreground shows a paved street with a sidewalk on the right side. The street appears to be empty, with no visible vehicles or pedestrians.
+
+2. **Trees and Bushes**: There are several trees",0.2550608813762665
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_026.jpg,"The image depicts an overhead view of a street scene. The street is paved with asphalt and has a white pedestrian crossing line on the left side. There are two streetlights positioned along the sidewalk, one closer to the center and another further down the sidewalk. The sidewalk is bordered by a curb and is lined with greenery",0.26134762167930603
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_029.jpg,"The image depicts an overhead view of a street scene. The street is paved with asphalt and has white pedestrian crosswalks on either side. There are two trees planted in the median, with one tree closer to the foreground and another further back. A bicycle is parked near the second tree. The sidewalk on the right side",0.26594048738479614
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_031.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street is paved with asphalt.
+   - There is a sidewalk on both sides of the street.
+
+2. **Trees and Bushes**:
+   - There are trees and bushes",0.2788097560405731
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_036.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street is paved with asphalt.
+   - There is a sidewalk on both sides of the street.
+
+2. **Trees and Bushes**:
+   - On the right side of",0.2729837894439697
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_053.jpg,"The image depicts an overhead view of a street scene. The street is marked with white lines, indicating lanes and possibly pedestrian crossings. There is a tree on the right side of the street, with its branches extending outward. The sidewalk adjacent to the tree has a small patch of grass or pavement. On the left side of",0.23485130071640015
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_059.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street appears to be made of concrete or asphalt.
+   - There is a sidewalk on the right side of the street, which is bordered by a curb.
+
+2. **Trees",0.26597943902015686
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_061.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street appears to be made of concrete or asphalt.
+   - There is a white pedestrian crossing line on the road.
+
+2. **Trees and Plants**:
+   - There are",0.2792423367500305
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_062.jpg,"The image is an aerial view of a street scene. Here are the details:
+
+1. **Street and Sidewalk**:
+   - The street appears to be made of asphalt.
+   - There is a sidewalk on the right side of the street, which is bordered by a curb.
+
+2. **Trees and Bush",0.26444011926651
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_075.jpg,"The image depicts an overhead view of a street scene with several key elements:
+
+1. **Street and Crosswalks**: The image shows a street with multiple crosswalks marked by white lines. There is a pedestrian crossing at the center of the image, which appears to be empty.
+
+2. **Bicycle**: A",0.22654789686203003
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_082.jpg,"The image depicts an overhead view of a street scene. The road is marked with white lines, indicating lanes and pedestrian crossings. There are two trees planted in the median of the street, with their trunks visible and branches extending outward. The sidewalk on either side of the street is lined with greenery, including bushes and",0.23954257369041443
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_087.jpg,"The image depicts an overhead view of a street scene. The street is marked with white lines, indicating lanes and possibly pedestrian crossings. There is a tree planted in the middle of the street, surrounded by greenery. On either side of the tree, there are sidewalks with white stripes. The sidewalk on the left side has",0.24308475852012634
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_003/UAV3/UAV3_frame_091.jpg,"The image depicts an overhead view of a street scene. The street is marked with white and black stripes, indicating a pedestrian crossing or crosswalk. There are two trees on either side of the street, with their trunks visible and branches extending upwards. The trees have green foliage. On the left side of the street,",0.23467224836349487
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV1/UAV1_frame_149.jpg,"The image depicts a modern cityscape with numerous high-rise buildings of varying heights and architectural styles. The buildings predominantly feature glass and concrete facades, with some having reflective surfaces that mirror the surrounding environment. The skyline is dominated by skyscrapers, creating a dense urban landscape.
+
+In the foreground, there is a wide,",0.24969635903835297
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV1/UAV1_frame_179.jpg,"The image depicts a modern cityscape with a variety of high-rise buildings, including skyscrapers and mid-rise structures. The buildings are predominantly glass and concrete, with some featuring reflective surfaces. The skyline is dominated by blue and gray tones, suggesting a contemporary architectural style.
+
+In the foreground, there is a wide, straight",0.25542014837265015
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV1/UAV1_frame_328.jpg,"The image depicts a modern urban landscape with a variety of high-rise buildings and low-rise structures. The scene includes several tall skyscrapers, some of which are blue and glassy, while others have different architectural styles. The buildings are predominantly modern, with clean lines and large windows. 
+
+In the foreground, there is",0.28264206647872925
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV1/UAV1_frame_390.jpg,"The image depicts a modern urban landscape with a variety of high-rise buildings and low-rise structures. The scene is characterized by a mix of architectural styles, including glassy skyscrapers and more traditional office buildings. The buildings are predominantly blue and gray, with some featuring reflective surfaces that catch the light. The sky is clear",0.27138182520866394
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV2/UAV2_frame_149.jpg,"The image depicts a modern urban landscape with a variety of high-rise buildings and low-rise structures. The scene is characterized by a mix of architectural styles, including sleek, glass-fronted skyscrapers and more traditional, multi-story buildings. The buildings are predominantly blue and gray, with some featuring reflective surfaces that catch the light",0.2609706521034241
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV2/UAV2_frame_288.jpg,"The image depicts a modern cityscape with a variety of high-rise buildings, including both residential and commercial structures. The buildings are predominantly blue and white, with some featuring reflective glass exteriors. The skyline is dominated by tall skyscrapers, creating a dense urban environment.
+
+In the foreground, there is a wide, straight",0.2439291924238205
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV2/UAV2_frame_562.jpg,"The image depicts a modern urban landscape with a variety of high-rise buildings and low-rise structures. The scene includes several tall skyscrapers, predominantly in shades of blue and gray, with some featuring reflective glass facades. Smaller buildings intersperse among the taller structures, creating a diverse architectural skyline.
+
+In the foreground,",0.2560933232307434
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_037.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The architecture features a mix of glass facades and geometric patterns. In the foreground, there is a wide road with multiple lanes, flanked by greenery and trees. The road appears to be well-maintained",0.3127703368663788
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_149.jpg,"The image depicts a modern urban landscape with several tall buildings. The buildings have a contemporary architectural style, featuring large glass windows and sleek designs. The foreground includes a wide, straight road with a few cars visible on it. The road is flanked by greenery, including trees and bushes, which add a touch of nature",0.29333987832069397
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_179.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The architecture features a mix of glass and concrete facades, with some buildings having unique, wave-like designs. The scene includes a wide, straight road that runs through the center, flanked by greenery such as",0.3188425898551941
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_288.jpg,"The image depicts a modern urban landscape featuring several high-rise buildings with sleek, contemporary designs. The buildings have large glass facades and are arranged in a grid-like pattern, creating a dense and organized skyline. In the foreground, there is a wide, straight road with multiple lanes, flanked by greenery and trees.",0.29476842284202576
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_328.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The architecture features a mix of glass and concrete facades, with some buildings having unique, geometric designs. The scene includes a wide, straight road that runs through the center, flanked by greenery such as trees",0.32110002636909485
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_390.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The architecture features a mix of glass and concrete, with some buildings having unique, curved designs. The scene includes a wide, straight road that runs through the center, flanked by greenery such as trees and bushes",0.30789443850517273
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_004/UAV3/UAV3_frame_562.jpg,"The image depicts a modern urban landscape with several tall buildings, including skyscrapers and high-rise structures. The architecture features a mix of glass facades and geometric designs. In the foreground, there is a wide road with multiple lanes, flanked by greenery and trees. The sky is clear with some clouds, suggesting",0.3063940107822418
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_004.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible in the foreground",0.26970750093460083
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_009.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.2709173560142517
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_016.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: In the background, there are tall buildings with reflective glass windows. The architecture appears modern and sleek.
+2. **Trees**: There are multiple trees planted along the sidewalk, providing greenery to the urban environment.
+3. **Sidew",0.29114830493927
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_018.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The architecture suggests a contemporary cityscape.
+
+2. **Trees**: A row of trees is visible on the left side of the image,",0.2725103795528412
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_024.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.27534720301628113
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_026.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible in the foreground",0.27400386333465576
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_027.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.27666807174682617
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_037.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.2731834650039673
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_052.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.27338072657585144
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_055.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The architecture suggests a commercial or office district.
+
+2. **Trees**: A row of trees is visible on the left side of the image",0.27242395281791687
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_063.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible in the foreground",0.2728271782398224
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_065.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by their modern architectural design with large glass windows and reflective surfaces.
+
+2. **Trees**: The area is lined with trees, providing greenery amidst the urban environment. The trees are",0.2769811749458313
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_079.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The architecture suggests a commercial or office district.
+
+2. **Trees**: A row of trees is planted along the sidewalk, providing greenery",0.276803582906723
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_081.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.274966835975647
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_082.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.2752189636230469
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_093.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.2741886377334595
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_094.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are tall, modern buildings in the background, characterized by their glass facades and numerous windows. The buildings appear to be part of a commercial or office complex.
+
+2. **Trees**: A row of trees is visible on the left",0.2745971977710724
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV1/UAV1_frame_098.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Foreground**: 
+   - A paved area with a grid-like pattern, likely a sidewalk or pedestrian path.
+   - A concrete structure, possibly a bench or a small shelter, positioned on the right side of the image.
+
+2. **Midground**",0.312076210975647
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_004.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the right side. The street appears to be empty, with no",0.2613840401172638
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_009.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the left side. The street appears to be empty, with no",0.26403701305389404
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_016.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with white dashed lines indicating lanes. There is also a sidewalk adjacent to the street.",0.2698368430137634
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_018.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a mix of modern architectural styles. The buildings have large windows and are predominantly glass and concrete structures.
+
+2. **Street**: In the foreground, there is a paved street with white",0.26926320791244507
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_024.jpg,"The image depicts a cityscape with several tall buildings in the background, featuring a mix of modern and traditional architectural styles. The buildings have large windows and are predominantly gray and blue in color. In the foreground, there is a paved area with a bus stop shelter, which appears to be made of metal and has a flat",0.2611083686351776
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_026.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a mix of modern and possibly older architectural styles. The buildings have large windows and are predominantly glass and concrete structures.
+
+2. **Street**: In the foreground, there is a paved",0.2620239853858948
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_027.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a mix of modern architectural styles. The buildings have large windows and are predominantly glass and steel structures.
+
+2. **Street**: In the foreground, there is a paved street with white",0.2657715678215027
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_037.jpg,"The image depicts an urban scene with several notable elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a modern architectural style with large windows and a mix of colors such as blue, gray, and brown.
+
+2. **Street**: The foreground shows a paved street with a sidewalk on",0.2585224509239197
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_052.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a modern architectural style with large windows and a mix of colors, including shades of blue, gray, and brown.
+
+2. **Street**: The foreground shows a paved street with a",0.26598554849624634
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_055.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a modern architectural style with large windows and a mix of colors, including shades of blue, gray, and brown.
+
+2. **Street**: The foreground shows a paved street with a",0.2613881826400757
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_063.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the right side. The street is lined with trees and bushes,",0.27291011810302734
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_064.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the left side. The street is marked with white dashed lines indicating",0.26640066504478455
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_065.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the right side. The street has a few trees planted along it",0.27726665139198303
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_079.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a mix of modern architectural styles. The buildings have large windows and are predominantly glass and concrete structures.
+
+2. **Street**: In the foreground, there is a paved street with a",0.2660978436470032
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_081.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with white lane markings. The road is bordered by a sidewalk on one side and a",0.26835018396377563
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_082.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring large windows and a modern architectural style.
+2. **Street**: The foreground shows a paved street with a sidewalk on the left side. The street is marked with white dashed lines indicating",0.26907986402511597
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_089.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by large windows and modern architectural designs. The buildings vary in color, with some being dark blue or gray, and others having a more reddish-brown hue.
+
+2. **",0.26781922578811646
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_093.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a modern architectural style with large windows and a mix of colors, including shades of blue, gray, and brown.
+
+2. **Street**: In the foreground, there is a paved",0.26195263862609863
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_094.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a mix of modern architectural styles. The buildings have large windows and are predominantly glass and concrete structures.
+
+2. **Street**: In the foreground, there is a paved street with a",0.26510870456695557
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV2/UAV2_frame_098.jpg,"The image depicts an urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, featuring a modern architectural style with large windows and a mix of colors such as blue, gray, and brown.
+
+2. **Street**: The foreground shows a paved street with white lane markings",0.26492518186569214
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_009.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have multiple stories and are predominantly rectangular in shape. The street itself has a smooth surface with visible lane markings, including a double yellow line down the center. The",0.2538740336894989
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_016.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on the sidewalk, and there are buildings on both sides of the street. The buildings have a modern architectural style with large windows. The street is paved with asphalt, and there are white lane markings visible. The shadows cast by the",0.277323842048645
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_018.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have multiple stories and are predominantly blue with some windows visible. The street itself has a paved surface with white lane markings, and there is a sidewalk adjacent to the",0.25570255517959595
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_024.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have multiple stories and are predominantly modern in design. The street itself has a paved surface with visible lane markings, including a double yellow line down the center. The",0.25914356112480164
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_027.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on the right side, and there are buildings on both sides of the street. The buildings have multiple stories and are predominantly modern in design. The street itself has a paved surface with visible lane markings, including a double yellow line down",0.2550753057003021
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_037.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The road has multiple lanes, separated by white dashed lines. The sidewalk is paved with tiles, and there is a small pedestrian area with a bench. The buildings have a",0.2558189034461975
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_055.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The road has multiple lanes, separated by white dashed lines. The sidewalk is paved with tiles, and there is a bench or similar structure near the center of the image.",0.2535921335220337
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_063.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The road has multiple lanes, separated by white dashed lines. The sidewalk is paved with tiles, and there is a bench or similar structure near the center of the image.",0.2518129348754883
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_065.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have a modern architectural style with large windows. The street appears to be wide and well-maintained, with clear lane markings. The shadows cast by the trees",0.2710522413253784
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_079.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The road has multiple lanes, separated by white dashed lines. The sidewalk is paved with tiles, and there is a small structure or shelter near the center of the image.",0.25568532943725586
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_081.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and the sidewalk is paved with a light-colored material. There are buildings on the left side of the street, featuring modern architectural designs with large windows. The shadows cast by the trees and buildings indicate that the sun",0.27198854088783264
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_082.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there is a sidewalk running parallel to the road. The road has multiple lanes, separated by dashed lines, and there is a median strip in the center. On the left side of the image, there are",0.2542954683303833
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_089.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on the right side, and there are buildings on both sides of the street. The buildings have a modern architectural style with large windows. The street is paved with asphalt and has white lane markings. The shadows cast by the buildings and",0.273746520280838
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_093.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have multiple stories and are predominantly blue and gray in color. The street itself has a paved surface with visible lane markings, including a double yellow line down the center",0.24220195412635803
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_094.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there are buildings in the background. The buildings have multiple stories and are predominantly modern in design. The street itself has a paved surface with visible lane markings, including a double yellow line down the center. The",0.26169881224632263
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_005/UAV3/UAV3_frame_098.jpg,"The image depicts an aerial view of a city street scene. The street is lined with trees on both sides, and there is a sidewalk running parallel to the street. The sidewalk is paved with white tiles, and the street itself is asphalt with visible lane markings. In the background, there are tall buildings with multiple windows,",0.2715381681919098
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_001.jpg,"The image depicts an aerial view of a building with a flat roof, surrounded by a well-maintained lawn and several trees. The building has a rectangular shape with a flat roof that appears to be covered in solar panels. The lawn is green and appears to be regularly maintained, with a few trees scattered around the area",0.2434532642364502
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_018.jpg,"The image depicts an aerial view of a building with a flat roof and a surrounding area that includes a grassy field with trees. The building has a rectangular shape with a flat roof, and the ground around it is paved with red bricks. There are also some shadows cast by the trees on the ground. The overall scene",0.271548330783844
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_021.jpg,"The image depicts an aerial view of a building with a flat roof and a surrounding green area. The building has a reddish-brown exterior with white lines running along its edges, possibly indicating structural or decorative elements. The green area is lush with trees and grass, and there is a paved path or walkway adjacent to",0.2596798241138458
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_032.jpg,"The image depicts an aerial view of a park with a large building in the foreground. The building has a flat roof and is constructed with red bricks, featuring a white-framed window on the right side. The roof appears to be covered with a layer of red leaves or debris. 
+
+In the background, there is a",0.2483329325914383
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_035.jpg,"The image depicts an aerial view of a park-like area with a mix of greenery and paved pathways. The foreground features a brick-paved area with a slight incline, leading up to a grassy field. This field is dotted with trees and shrubs, creating a natural landscape. There are also a few benches",0.2241973578929901
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_043.jpg,"The image depicts an aerial view of a park-like area with a building structure in the foreground. The building has a flat roof and is constructed with red bricks, featuring a white window or skylight on the right side. The surrounding area includes green grass, several trees with green foliage, and a few scattered bushes.",0.2412954568862915
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_051.jpg,"The image depicts an aerial view of a park-like area with a mix of greenery and paved pathways. The foreground features a brick-paved area with a slight incline, leading up to a building with a flat roof and a small section of glass windows. The middle ground is dominated by a grassy field with scattered",0.2408313751220703
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_052.jpg,"The image depicts an aerial view of a building with a flat roof, surrounded by a grassy area and trees. The building has a rectangular shape with a flat roof that appears to be covered in red tiles or shingles. There is a small section of the roof that is open, revealing a white interior space. The",0.28584375977516174
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_068.jpg,"The image depicts an aerial view of a park-like area with a large building structure in the foreground. The building has a flat roof and is constructed with red bricks, featuring a series of rectangular windows along its sides. The roof appears to be covered with a light-colored material, possibly metal or glass.
+
+In the background,",0.23457331955432892
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_076.jpg,"The image depicts an aerial view of a park-like area with a mix of greenery and paved pathways. The foreground features a brick-paved area with a series of parallel lines, possibly indicating parking spaces or a walkway. The middle ground is dominated by a grassy area with scattered trees, providing a natural and serene",0.22428975999355316
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_085.jpg,"The image depicts an aerial view of a building with a flat roof and a surrounding green area. The building has a rectangular shape with a flat, tiled roof that extends outward in all directions. The roof is bordered by a series of vertical lines, possibly indicating the edges of the building's structure.
+
+Surrounding the building",0.264213502407074
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_089.jpg,"The image depicts an aerial view of a park-like area with a mix of greenery and paved pathways. The foreground features a brick-paved area with a series of parallel lines, possibly indicating a parking lot or a similar structured space. The middle ground is dominated by a grassy field interspersed with trees, creating",0.2242852747440338
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV1/UAV1_frame_090.jpg,"The image depicts an aerial view of a park-like area with a large building structure in the foreground. The building has a flat roof and is constructed with red bricks, featuring a white-framed window on the right side. The ground around the building is paved with light-colored tiles, and there are several trees with green foliage",0.23607824742794037
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_001.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - There is a grassy area with several trees, some of which have purple flowers.
+   - The grass appears to be well-maintained and green.
+
+2. **",0.24284175038337708
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_018.jpg,"The image depicts an aerial view of a park or outdoor area with several key features:
+
+1. **Wooden Structures**: There are wooden walkways and seating areas, likely part of a public park or recreational facility.
+2. **Seating Area**: A large, open seating area with multiple rows of benches, shaded by",0.298296183347702
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_021.jpg,"The image depicts an aerial view of a park or garden area. The scene includes several elements:
+
+1. **Wooden Structures**: There are wooden walkways and benches with metal railings, forming a series of pathways that guide visitors through the area.
+2. **Grass and Trees**: The ground is covered with green",0.3010973036289215
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_032.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - There is a grassy area with several trees, some of which have green leaves and others with yellowish leaves.
+   - The grass appears to be well-maintained",0.242749884724617
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_035.jpg,"The image depicts an aerial view of a park or garden area. The scene includes a large, open grassy field with several trees scattered across it. The trees have green foliage and some are in full bloom with pink flowers. There is a paved walkway or path that runs through the center of the image, bordered by",0.28903287649154663
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_043.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - There is a grassy area with several trees, some of which have green leaves and others with yellowish leaves, indicating a change in seasons.
+   - The grass appears",0.21907058358192444
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_051.jpg,"The image depicts an aerial view of a park or outdoor area with several key features:
+
+1. **Wooden Structures**: There are wooden walkways and platforms, including a large, open-air structure that appears to be a pavilion or amphitheater. The walkways are made of wood planks and have railings",0.2965181767940521
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_052.jpg,"The image depicts an aerial view of a park or garden area. The scene includes a mix of greenery and man-made structures. There is a large, open grassy area with several trees scattered throughout, casting shadows on the ground. The trees have varying shades of green, indicating different types or stages of growth.
+
+To",0.2808064818382263
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_068.jpg,"The image depicts an aerial view of a park or garden area. The scene includes:
+
+1. **Wooden Pathways**: There are multiple wooden pathways and walkways, some with railings on the sides.
+2. **Trees and Shrubs**: Various trees and shrubs are scattered throughout the area, providing greenery",0.30775225162506104
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_076.jpg,"The image depicts an aerial view of a park or outdoor area with several key features:
+
+1. **Wooden Pathway**: There is a wooden pathway that runs diagonally from the bottom left to the top right of the image. The pathway appears to be part of a larger structure, possibly a bridge or a walkway",0.3041837811470032
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_085.jpg,"The image depicts an aerial view of a park or garden area with several key features:
+
+1. **Wooden Pathways and Structures**: There are multiple wooden pathways and structures, including a large, open-air pavilion or gazebo with a roof made of wooden slats. The pathways are lined with trees and bushes.",0.29863935708999634
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_089.jpg,"The image depicts an aerial view of a park or garden area with several key features:
+
+1. **Wooden Pathway**: There is a wooden pathway that runs diagonally from the bottom left to the top right of the image. The pathway appears to be part of a larger structure, possibly a bridge or a walkway",0.30492717027664185
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV2/UAV2_frame_090.jpg,"The image depicts an aerial view of a park or garden area with several key features:
+
+1. **Wooden Pathways**: There are multiple wooden pathways and walkways that form a network throughout the area. These pathways are likely designed for pedestrian use, providing a clear and accessible route through the green space.
+
+2. **",0.300747811794281
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_001.jpg,"The image depicts an aerial view of a park or green space with a mix of trees and grassy areas. The foreground features a paved pathway that appears to be part of a larger park or recreational area. The pathway is bordered by metal railings on one side, suggesting it might be a walking or cycling path. The",0.2765604853630066
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_018.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - A paved pathway or walkway runs diagonally from the bottom left to the top right of the image.
+   - The pathway appears to be made of concrete or a similar",0.2747499644756317
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_021.jpg,"The image depicts an aerial view of a park or garden area with a paved walkway running diagonally from the bottom left to the top right. The walkway is bordered by a wooden fence on the left side and a metal railing on the right side. The ground is covered with grass, and there are several trees with",0.29302650690078735
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_032.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - A paved pathway or walkway made of light-colored tiles or slabs.
+   - The pathway has a series of steps leading up to a higher elevation.
+
+2. **",0.28479498624801636
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_035.jpg,"The image depicts an aerial view of a park or garden area with a mix of greenery and pathways. The foreground features a paved pathway with a metal railing on the right side, leading towards a grassy area with trees. The trees have varying shades of green and some yellow leaves, indicating a change in seasons. There",0.27447310090065
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_043.jpg,"The image depicts an aerial view of a park or green space with a paved walkway leading down to a grassy area. The walkway is made of light-colored tiles and has a metal railing on one side. There are several trees with varying shades of green foliage, indicating different types of vegetation. The grass appears well",0.293472558259964
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_051.jpg,"The image depicts an aerial view of a park or green space with a paved walkway leading down a hill. The walkway is made of interlocking wooden planks and has a metal railing on one side. The path curves gently as it descends, providing a clear path for pedestrians.
+
+On the left side of the",0.3093346655368805
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_052.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - A paved pathway or walkway runs diagonally from the bottom left to the top right of the image.
+   - The pathway appears to be made of concrete or a similar",0.27449482679367065
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_068.jpg,"The image depicts an aerial view of a park or green space with a paved walkway running diagonally from the bottom left to the top right. The walkway is bordered by a wooden fence on the left side and a metal railing on the right side. The ground is covered with grass, and there are several trees with",0.2815464735031128
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_076.jpg,"The image depicts an aerial view of a park or green space with a wooden walkway leading down to a grassy area. The walkway is made of wooden planks and has a railing on one side. The grassy area is lush and green, with several trees scattered throughout. Some trees have yellow leaves, indicating",0.26909053325653076
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_085.jpg,"The image depicts an aerial view of a park or green space with a mix of trees and grassy areas. The foreground features a paved pathway or walkway that appears to be part of a larger structure, possibly a bridge or an elevated walkway. The pathway is bordered by metal railings on one side and a wooden",0.27874404191970825
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_089.jpg,"The image depicts an outdoor scene with a mix of natural and man-made elements. Here is a detailed description:
+
+1. **Foreground**:
+   - A paved pathway or walkway made of light-colored tiles or slabs.
+   - The pathway has a metal railing on the right side, which appears to be part of",0.28042399883270264
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_006/UAV3/UAV3_frame_090.jpg,"The image depicts an aerial view of a park or green space with a paved walkway leading up to a building. The walkway is made of wooden planks and has a metal railing on one side. The surrounding area is lush with green grass and various trees, some of which have yellow leaves, indicating it might be",0.28745830059051514
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV1/UAV1_frame_036.jpg,"The image depicts an aerial view of a cityscape featuring several tall buildings and a wide, paved area in the center. The buildings have a modern architectural style with numerous windows. The paved area is lined with trees, creating a green space that separates the buildings from the road on the right side. The shadows cast by the",0.26075997948646545
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV1/UAV1_frame_091.jpg,"The image depicts an aerial view of a cityscape featuring several tall buildings and a wide, paved area in the center. The buildings have a modern architectural style with numerous windows. The paved area is lined with trees on both sides, creating a green corridor. There are also some smaller structures visible at the edges of the image",0.24921239912509918
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_036.jpg,"The image depicts a modern urban scene with several key elements:
+
+1. **Buildings**: There are multiple high-rise buildings, including a prominent blue building on the left and a white building with a curved facade on the right. The buildings have a contemporary architectural style with numerous windows.
+
+2. **Trees**: Several trees are",0.2697591781616211
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_044.jpg,"The image depicts an urban scene with several notable features:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by their modern architectural design. The buildings have a predominantly blue and white color scheme.
+2. **Trees**: Several trees are scattered throughout the scene, providing a touch of greenery",0.27505505084991455
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_045.jpg,"The image depicts an urban scene with several notable features:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by their modern architectural designs. The buildings have a mix of blue and white facades.
+2. **Trees**: Several trees are planted along the sidewalk, providing greenery amidst the",0.27228695154190063
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_052.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and white colors. The paved area is lined with trees, creating a green space amidst the urban environment. Shadows cast by the trees indicate that the sun",0.3049623966217041
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_054.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and gray colors. The paved area is surrounded by trees, providing some greenery amidst the urban environment. The shadows cast by the buildings indicate that the",0.2948557436466217
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_058.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring numerous windows and a mix of blue and gray colors. The paved area is lined with trees, which provide some greenery amidst the urban environment. The shadows cast by the trees indicate that",0.2984580397605896
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_063.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and gray colors. The paved area is lined with trees, providing some greenery amidst the urban environment. The shadows cast by the trees indicate that the",0.2947492301464081
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_074.jpg,"The image depicts a modern urban scene with several notable features:
+
+1. **Buildings**: The buildings in the image are tall and modern, with a mix of glass and concrete structures. The buildings on the left and right sides appear to be high-rise office buildings or residential complexes.
+
+2. **Trees**: There are several",0.26524677872657776
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_075.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and white colors. The paved area is lined with trees, providing some greenery amidst the urban environment. The shadows cast by the trees indicate that the",0.30169618129730225
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_079.jpg,"The image depicts an urban scene with several notable features:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by their modern architectural design. The buildings have a predominantly blue and white color scheme.
+
+2. **Trees**: Several trees are scattered throughout the area, providing greenery amidst the urban",0.2635337710380554
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_087.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and white colors. The paved area is surrounded by trees, which provide some greenery to the otherwise concrete environment. There are also a few small objects",0.28489845991134644
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_091.jpg,"The image depicts an urban scene with several tall buildings and a paved area in the foreground. The buildings have a modern architectural style, featuring large windows and a mix of blue and white colors. The paved area is lined with trees, providing some greenery amidst the urban environment. There are shadows cast by the trees and buildings",0.2916593551635742
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV2/UAV2_frame_096.jpg,"The image depicts an urban scene with several notable features:
+
+1. **Buildings**: There are multiple high-rise buildings in the background, characterized by their modern architectural design. The buildings have a predominantly blue and white color scheme.
+2. **Trees**: Several trees are planted along the sidewalk, providing greenery to the urban",0.2662167251110077
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_044.jpg,"The image depicts a cityscape with a mix of modern and traditional architecture. In the foreground, there is a paved area with several trees planted in a row along a sidewalk. The trees have green foliage and are spaced evenly apart. The sidewalk appears to be made of concrete or a similar material.
+
+In the background, there",0.27754056453704834
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_045.jpg,"The image depicts a cityscape with several tall buildings, predominantly in shades of blue and gray. The buildings have a modern architectural style with numerous windows. In the foreground, there is a paved area with a sidewalk that runs parallel to the buildings. Along the sidewalk, there are several trees with green foliage, providing a contrast",0.2726699709892273
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_052.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with glass facades. In the foreground, there is a paved area with a series of trees planted in a row, providing some greenery amidst the urban environment. The ground appears to",0.2926725149154663
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_054.jpg,"The image depicts a cityscape with a mix of modern high-rise buildings and lower residential or commercial structures. The foreground features a paved area with several trees, including a large bushy tree in the bottom right corner. The middle ground shows a street with a few parked cars and more trees lining the sidewalk. The background consists",0.2755032479763031
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_058.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with large glass windows. In the foreground, there is a paved area with a series of trees planted in a circular pattern. The trees are green and appear to be well-maintained",0.293523907661438
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_063.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with large glass windows. In the foreground, there is a paved area with a few trees planted in a row, providing some greenery amidst the urban environment. The sky appears to be",0.28610002994537354
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_066.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with large windows. In the foreground, there is a paved area with a series of trees planted in a row. The trees are green and appear to be well-maintained. The",0.29120832681655884
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_074.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with reflective glass facades. In the foreground, there is a paved area with a series of trees planted in a row along the sidewalk. The trees are green and appear to be well",0.2933798134326935
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_075.jpg,"The image depicts an urban scene with several tall buildings in the background, characterized by their modern architectural design and large windows. In the foreground, there is a paved area with a series of trees planted in a row. The trees have green foliage and are evenly spaced along the path. The ground appears to be made of concrete",0.2887057065963745
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_079.jpg,"The image depicts an urban scene with several tall buildings in the background, characterized by their modern architectural design and blue glass facades. In the foreground, there is a paved area with a series of trees planted in a row. The trees have green foliage and are spaced evenly along the sidewalk. The pavement appears to be made",0.2907596230506897
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_087.jpg,"The image depicts an urban scene with several tall buildings in the background, characterized by their modern architectural design and blue glass facades. In the foreground, there is a paved area with a series of green trees planted in a row along the sidewalk. The trees have dense foliage and are evenly spaced. The pavement appears to be",0.29001307487487793
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_088.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with large windows. In the foreground, there is a paved area with a series of trees planted in a row, providing some greenery amidst the urban environment. The ground appears to be",0.29583457112312317
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_091.jpg,"The image depicts an urban scene with several tall buildings in the background, characterized by their modern architectural design and large glass windows. In the foreground, there is a paved area with a series of trees planted in neat rows along a sidewalk. The trees have green foliage and are spaced evenly apart. The sidewalk appears to be made",0.2757401764392853
+AirCopBench_Data/Sim_3_UAVs/Samples/images/scene_007/UAV3/UAV3_frame_096.jpg,"The image depicts a cityscape with several tall buildings, including skyscrapers and mid-rise structures. The buildings have a modern architectural style with reflective glass facades. In the foreground, there is a paved area with a series of trees planted in a row, providing greenery amidst the urban environment. The trees are evenly",0.28498202562332153
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/3-40m-1623936183309908992-UAV1.png,"The image depicts a cityscape with various elements of urban infrastructure and vehicles. Here is a detailed description:
+
+1. **Buildings**: 
+   - There are several multi-story buildings, including residential apartments and possibly commercial structures.
+   - The buildings have a mix of architectural styles, with some having flat roofs and others with",0.2324557900428772
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/3-40m-1624108967590171392-UAV1.png,"The image depicts an aerial view of a suburban neighborhood with a multi-lane road running through it. The road is divided by a median strip, and there are several cars driving on the road. On either side of the road, there are houses with brown roofs and green lawns. There are also trees and bushes along",0.2862094044685364
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/3-40m-1624170864769928192-UAV1.png,"The image depicts a cityscape with several key elements:
+
+1. **Roadway**: A wide, multi-lane road runs horizontally across the image. The road is divided by a median strip with grass and trees.
+2. **Railroad Tracks**: On the left side of the image, there are elevated railroad tracks running",0.26944100856781006
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/3-40m-1624171352874600448-UAV1.png,"The image depicts a cityscape with several key elements:
+
+1. **Buildings**: There are multiple buildings, including residential apartments and possibly commercial structures. The buildings have different architectural styles, with some having flat roofs and others having sloped roofs.
+
+2. **Street**: A street runs through the center of the image,",0.2700236439704895
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/4-40m-1629097589330443008-UAV1.png,"The image depicts an aerial view of a suburban area with a mix of residential and commercial buildings. The scene includes a multi-lane road with several cars driving on it, indicating active traffic. There is a large parking lot adjacent to the buildings, filled with vehicles. The area is surrounded by greenery, including trees and",0.27742478251457214
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/4-40m-1629109485061830400-UAV1.png,"The image depicts a 3D rendering of a road intersection with multiple lanes and a central divider. The road is surrounded by lush greenery, including trees and bushes, and there are some rocks and boulders scattered along the edges. The road curves gently to the right, and there are several vehicles visible on the",0.3431617319583893
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/6-40m-1628410764252718848-UAV1.png,"The image depicts a 3D-rendered urban scene with various buildings and structures. The scene includes:
+
+1. **Buildings**: There are several multi-story buildings, some of which appear to be residential or office spaces. The architecture varies, with some buildings having flat roofs and others having more intricate designs.
+
+2.",0.30787473917007446
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV1/6-40m-1628412914992445440-UAV1.png,"The image depicts an urban scene with several multi-story buildings, likely residential or commercial structures. The buildings have a somewhat worn and aged appearance, with visible wear and tear on the facades. The architecture includes flat roofs and balconies. There is a mix of green spaces, including grassy areas and trees, interspers",0.25378310680389404
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/3-40m-1623936183309908992-UAV2.png,"The image depicts a cityscape with several notable features:
+
+1. **Buildings**: There are multiple buildings, including a large multi-story building on the left side of the image. This building has a modern architectural design with a combination of red and beige colors. Another prominent building in the center-right of the image has a",0.22099506855010986
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/3-40m-1624108967590171392-UAV2.png,"The image depicts an aerial view of a roundabout in a suburban area. The roundabout is centrally located and features a large, circular island with a central structure that appears to be a monument or sculpture. The island is surrounded by a green lawn and is flanked by sidewalks on all sides.
+
+Surrounding the round",0.2560124099254608
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/3-40m-1624170864769928192-UAV2.png,"The image depicts a city street scene with various elements and objects. Here is a detailed description of the image:
+
+1. **Buildings**: 
+   - There are several buildings in the image, including multi-story structures and smaller residential or commercial buildings.
+   - The buildings have different architectural styles, with some having flat roofs",0.2788541615009308
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/3-40m-1624171352874600448-UAV2.png,"The image depicts an aerial view of a city street intersection. The scene includes several key elements:
+
+1. **Street Layout**: The main road is a multi-lane highway with clearly marked lanes and dashed lines indicating the center divider. There are multiple lanes for both vehicular traffic and possibly public transportation.
+
+2. **Build",0.30619287490844727
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/4-40m-1629097589330443008-UAV2.png,"The image depicts a suburban neighborhood with a mix of residential and commercial properties. The area is surrounded by a body of water, likely a lake or river, which runs along the right side of the image. The road in the foreground is a two-lane highway with multiple lanes for traffic, including cars and trucks.",0.24700206518173218
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/4-40m-1629109485061830400-UAV2.png,"The image depicts an aerial view of a multi-lane highway with several cars in motion. The highway is surrounded by greenery, including trees and grassy areas. There are also some rocks and a stone wall on the sides of the road. The road appears to be well-maintained, with clear lane markings and",0.29054534435272217
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/6-40m-1628410764252718848-UAV2.png,"The image depicts a 3D-rendered urban scene with various buildings and structures. The foreground features a large, classical-style building with columns and a pediment, surrounded by greenery including trees and bushes. To the left of this building is a modern skyscraper with a grid-like facade. In the background, there",0.296150803565979
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV2/6-40m-1628412914992445440-UAV2.png,"The image depicts an aerial view of a cityscape with various buildings and streets. The scene includes multiple multi-story residential buildings, some with balconies and windows. There are also smaller structures, possibly shops or small businesses, along the streets. The streets are lined with trees, and there are cars driving on them. The",0.28759199380874634
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/3-40m-1623936183309908992-UAV3.png,"The image depicts a suburban neighborhood with a mix of residential and commercial buildings. The scene includes several houses with different architectural styles, some featuring thatched roofs and others with more modern designs. The streets are lined with trees and greenery, creating a pleasant and well-maintained environment.
+
+There are multiple cars parked along the",0.25899219512939453
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/3-40m-1624108967590171392-UAV3.png,"The image depicts an aerial view of a residential area with several buildings and streets. The scene includes:
+
+1. **Buildings**: There are multiple houses with different architectural styles, including one with a flat roof and another with a sloped roof. One building appears to be a multi-story structure with balconies.
+
+2.",0.2774044871330261
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/3-40m-1624171352874600448-UAV3.png,"The image depicts an urban intersection with several key elements:
+
+1. **Road Layout**: The road is divided into multiple lanes, with a central divider and a roundabout at the center. There are two main roads converging at the intersection, each with a lane for each direction of traffic.
+
+2. **Vehicles**:",0.31267064809799194
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/4-40m-1629097589330443008-UAV3.png,"The image depicts a 3D-rendered, aerial view of a suburban area with several houses and vehicles. The houses are primarily single-story structures with varying roof designs, including some with thatched roofs. The area is surrounded by lush greenery, including trees and bushes, and there are roads and pathways connecting the houses",0.30304455757141113
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/4-40m-1629109485061830400-UAV3.png,"The image depicts a multi-lane highway with several cars in motion. The highway is surrounded by greenery, including trees and grassy areas. There are also some large rocks and boulders scattered around the landscape. The road has multiple lanes, and the vehicles are distributed across these lanes. The overall scene appears to",0.3052217364311218
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV3/6-40m-1628410764252718848-UAV3.png,"The image depicts an aerial view of a small town or suburban area. The scene includes several buildings, including multi-story residential apartments and single-family homes. There is a two-lane road running through the center of the image, with cars driving on it. On either side of the road, there are various structures such as",0.2819429039955139
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/3-40m-1623936183309908992-UAV4.png,"The image depicts a suburban neighborhood with a mix of residential and commercial buildings. The houses have thatched roofs, and the area is well-maintained with green lawns and trees. There is a roundabout in the center of the image, surrounded by a landscaped area with bushes and flowers. The streets are lined",0.2861248254776001
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/3-40m-1624108967590171392-UAV4.png,"The image depicts a street scene with several key elements:
+
+1. **Buildings**: There is a multi-story building on the left side of the image, which appears to be a commercial or residential structure. The building has a flat roof and is painted in shades of gray.
+
+2. **Street**: The street runs horizontally",0.2844657301902771
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/3-40m-1624170864769928192-UAV4.png,"The image depicts an aerial view of a residential area with several houses and a roundabout. The houses are arranged in a row along the left side of the image, with each house having a similar architectural style featuring white walls and brown roofs. The houses are surrounded by green lawns and small trees.
+
+In the foreground,",0.27151718735694885
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/3-40m-1624171352874600448-UAV4.png,"The image depicts a street scene with multiple buildings and vehicles. The buildings vary in architectural styles, including modern and traditional designs. There are several cars on the road, some of which appear to be moving. The street is lined with trees and has a sidewalk on both sides. The overall scene suggests a suburban or urban area",0.27248257398605347
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/4-40m-1629097589330443008-UAV4.png,"The image depicts an aerial view of a road that curves gently to the right, bordered by a body of water on one side and a mix of greenery and residential structures on the other. The road is multi-lane, with vehicles visible in various lanes. The surrounding area includes trees, grassy areas, and some",0.277885764837265
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/4-40m-1629109485061830400-UAV4.png,"The image depicts an aerial view of a multi-lane road surrounded by natural scenery. The road has four lanes in each direction, separated by a central divider. There are several vehicles on the road, including cars and trucks, indicating moderate traffic. The surrounding area is lush with greenery, featuring trees, bushes, and",0.2597954571247101
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/6-40m-1628410764252718848-UAV4.png,"The image depicts a small town or village with various buildings and structures. The scene includes:
+
+1. **Buildings**: There are several houses and buildings, including a church with a steeple and a silo.
+2. **Roads**: A main road runs through the center of the image, with smaller roads",0.261749804019928
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV4/6-40m-1628412914992445440-UAV4.png,"The image depicts an aerial view of a residential area with several buildings and a winding road. The buildings are primarily multi-story structures, with some having flat roofs and others with sloped roofs. The area is surrounded by greenery, including grassy fields and trees. The road curves gently around the buildings, and there are",0.2814706265926361
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/3-40m-1623936183309908992-UAV5.png,"The image depicts an urban street scene viewed from above, likely from an aerial perspective. The street is lined with buildings on both sides. On the left side of the street, there are several multi-story buildings with a mix of architectural styles, including some with balconies and others with flat roofs. The buildings appear to be",0.2731820344924927
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/3-40m-1624108967590171392-UAV5.png,"The image depicts an urban street scene with several key elements:
+
+1. **Buildings**: There are two prominent buildings in the foreground:
+   - The left building has a modern, rectangular design with a light-colored facade and black horizontal stripes.
+   - The right building has a more traditional architectural style with beige and brown tones",0.2721821069717407
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/3-40m-1624170864769928192-UAV5.png,"The image depicts an urban street scene with several key elements:
+
+1. **Buildings**: There are tall buildings on both sides of the street, with one building on the left appearing to be very dark and possibly made of glass or metal. The other building on the right is more modern, with a beige facade and multiple",0.26642632484436035
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/3-40m-1624171352874600448-UAV5.png,"The image depicts an aerial view of a residential area with a two-lane road running through it. The road is flanked by houses on both sides, with the houses having various roof colors and designs. The houses are surrounded by well-maintained lawns and trees, indicating a suburban setting. There are also some",0.28161901235580444
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/4-40m-1629097589330443008-UAV5.png,"The image depicts a scene with a steep, rocky cliff on the right side, leading down to a body of water. The cliff is rugged and uneven, with some vegetation visible at the top. In the foreground, there is a road that curves around the cliff, with several vehicles driving along it. The road is bordered",0.3095620572566986
+AirCopBench_Data/Sim_5_UAVs/Samples/UAV5/6-40m-1628412914992445440-UAV5.png,"The image depicts an aerial view of a residential area with several houses and a small road. The houses have different architectural styles, with some featuring pitched roofs and others having flat roofs. The surrounding landscape includes green lawns and trees, and there is a paved road winding through the area. The overall scene appears to be a",0.25601890683174133

@@ -1,0 +1,2 @@
+scene,uav1_device_count,uav1_altitude_m,uav1_avg_slant_dist_m,uav1_injected_load_kbps,uav1_rx_throughput_kbps,uav1_avg_e2e_delay_ms,uav1_true_loss_rate,uav2_device_count,uav2_altitude_m,uav2_avg_slant_dist_m,uav2_injected_load_kbps,uav2_rx_throughput_kbps,uav2_avg_e2e_delay_ms,uav2_true_loss_rate,uav3_device_count,uav3_altitude_m,uav3_avg_slant_dist_m,uav3_injected_load_kbps,uav3_rx_throughput_kbps,uav3_avg_e2e_delay_ms,uav3_true_loss_rate
+scene_002_d4-4-151,4,16,18.5821,256,0,0,1,4,16,17.7879,256,0,0,1,151,16,17.8776,9664,0,0,1

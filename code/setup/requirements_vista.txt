@@ -1,0 +1,22 @@
+# VISTA environment (Python 3.11). PyTorch itself is installed first by
+# setup_env.sh from the CUDA wheel index; everything else is here.
+transformers==4.57.1
+accelerate>=1.10,<2
+peft==0.17.1
+datasets>=4.0,<5
+torchao==0.11.0          # matches torch 2.7; provides int4_weight_only (Stage 2 QoS)
+sentencepiece            # DeBERTa-v3 tokenizer (Stage 2)
+tiktoken
+protobuf
+qwen-vl-utils            # Qwen2.5-VL baseline (Stage 1)
+einops                   # Moondream2 remote code
+pyvips-binary            # Moondream2 image handling
+pyvips
+huggingface_hub
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+pillow
+tqdm

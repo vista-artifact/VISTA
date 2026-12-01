@@ -1,0 +1,55 @@
+scene_id,uav1_present,uav1_object_count,uav1_object_count_exact,uav1_usable,uav1_degradation,uav1_altitude_tier_m,uav1_collab_when,uav1_collab_who,uav2_present,uav2_object_count,uav2_object_count_exact,uav2_usable,uav2_degradation,uav2_altitude_tier_m,uav2_collab_when,uav2_collab_who
+23-00000004,True,7,True,True,Small target / Long distance;Out of FoV,100,True,2,True,,False,False,"Image loss, motion blur",40,True,1
+23-00000020,False,,,,,,,,True,19,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,1
+23-00000046,True,10,True,True,Small target / Long distance;Out of FoV,100,,2,True,22,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,1
+23-00000065,True,16,True,True,Object occlusion;Small target / Long distance,100,True,2,True,23,True,True,,40,False,
+23-00000067,True,16,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,False,,True,,False,True,"Image loss, motion blur",40,True,1
+23-00000075,True,17,True,True,Small target / Long distance;Out of FoV,100,False,,True,,False,True,"Image loss, motion blur",40,True,1
+23-00000076,True,17,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,24,True,True,,40,False,
+23-00000100,False,,,,,,,,True,26,True,True,Object occlusion,40,,1
+25-00000066,True,29,True,True,Object occlusion;Small target / Long distance,100,True,2,True,21,True,True,Small target / Long distance;Out of FoV,100,True,1
+25-00000125,True,31,True,True,Small target / Long distance;Out of FoV,100,True,2,False,,,,,,,
+25-00000150,True,34,True,True,Small target / Long distance;Out of FoV,100,True,2,True,17,True,True,Object occlusion;Small target / Long distance,100,True,2
+25-00000340,True,56,True,True,Object occlusion;Small target / Long distance,100,True,2,True,36,True,True,Object occlusion;Low SNR (noisy);Small target / Long distance,100,True,1
+27-00000635,True,59,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,,2,True,51,True,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,1
+28-00000045,True,26,True,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,2,True,80,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,
+29-00000450,True,45,True,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,60,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+29-00000593,True,40,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+30-00000415,True,70,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,,2,True,90,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+39-00000460,True,5,True,True,Under shadow;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,70,True,2,True,15,True,True,Under shadow;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,70,True,1
+39-00000667,True,4,True,True,Under shadow;Small target / Long distance;Brightness imbalance;Lighting imbalance;motion blur,100,False,,True,,False,True,"['Image loss', 'Lighting imbalance', 'Brightness imbalance'], motion blur",40,True,1
+39-00000680,True,4,True,True,Under shadow;Small target / Long distance;Brightness imbalance;Lighting imbalance;motion blur,100,False,,True,,False,True,"['Image loss', 'Lighting imbalance', 'Brightness imbalance'], motion blur",40,False,1
+39-00000700,True,5,True,True,Under shadow;Small target / Long distance;Brightness imbalance;Lighting imbalance;motion blur,100,False,,True,,False,True,Image loss;Brightness imbalance;Lighting imbalance;motion blur,40,True,1
+42-00000070,True,37,True,True,Under shadow;Small target / Long distance;Out of FoV,100,True,2,True,44,True,True,Under shadow;Small target / Long distance;Out of FoV,100,True,1
+42-00000350,True,29,True,True,Small target / Long distance;Out of FoV;motion blur,100,True,1,True,22,True,True,Small target / Long distance;Out of FoV;motion blur,100,True,1
+45-00000010,True,50,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;motion blur,100,True,1
+45-00000140,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;motion blur,100,True,1
+45-00000318,True,50,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Others（Please fill in below）;motion blur,100,True,2,True,50,False,True,Object occlusion;Under shadow;Low SNR (noisy);Small target / Long distance;Out of FoV;motion blur,100,True,1
+50-00000383,True,20,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,50,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+50-00000600,True,30,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,50,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+51-00000544,True,30,True,True,Small target / Long distance;Out of FoV;motion blur,100,True,2,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+54-00000486,True,40,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,60,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+54-00000570,True,40,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,,True,60,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+54-00000665,True,30,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,34,True,True,Object occlusion,40,True,1
+58-00000005,True,20,False,True,Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,2,True,20,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,1
+58-00000050,True,20,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,2,True,20,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,1
+58-00000285,True,10,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,2,True,30,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,1
+58-00000370,True,58,True,True,Object occlusion;Small target / Long distance;Out of FoV;Lighting imbalance;Brightness imbalance,100,True,2,True,30,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;Brightness imbalance;Lighting imbalance;motion blur,100,True,1
+63-00000020,True,11,True,True,Small target / Long distance;Out of FoV,100,True,2,True,20,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,1
+63-00000279,True,10,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,14,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,1
+63-00000420,True,9,True,True,Object occlusion;Out of FoV,70,True,2,True,14,True,True,Object occlusion;Small target / Long distance,100,True,1
+64-00000230,True,10,True,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,10,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,1
+64-00000450,True,20,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,2,True,15,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,1
+65-00000435,True,30,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+65-00000700,True,30,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,2
+66-00000465,True,50,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,80,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,
+66-00000520,True,80,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,36,True,True,,40,False,
+66-00000570,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,2,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV,100,True,1
+69-00000174,True,70,False,True,Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,70,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+69-00000403,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;motion blur,100,True,2,True,70,False,True,Under shadow;Small target / Long distance,100,True,1
+69-00000490,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;motion blur,100,True,2,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+69-00000550,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,70,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+70-00000100,True,60,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,80,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,1
+76-00000175,True,40,False,True,Object occlusion;Small target / Long distance;Out of FoV,100,True,2,True,80,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1
+76-00000420,True,30,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,,2,False,,,,,,,
+78-00000300,True,100,False,True,Object occlusion;Under shadow;Small target / Long distance;Out of FoV;motion blur,100,True,2,True,100,False,True,Object occlusion;Small target / Long distance;Out of FoV;motion blur,100,True,1

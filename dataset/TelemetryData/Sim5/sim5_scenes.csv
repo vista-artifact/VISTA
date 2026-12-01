@@ -1,0 +1,4 @@
+scene_id,altitude_m,n_frames,n_complete_5uav_frames,n_altitude_conflicts,source
+3-40m,40,16,16,0,filename
+4-40m,40,16,16,0,filename
+6-40m,40,17,15,0,filename

@@ -1,0 +1,38 @@
+{
+  "SmolVLM-256M-Instruct (zero-shot)": {
+    "total_params": 256484928,
+    "clip_score_mean": 0.266921273225434,
+    "clip_score_std": 0.02241328458908637,
+    "n_samples": 373,
+    "n_truncated_to_77_tokens": 0,
+    "mean_latency_ms": 1909.3084748461843,
+    "p50_latency_ms": 1996.757298707962,
+    "p95_latency_ms": 2198.1056943535805,
+    "p99_latency_ms": 3214.63525600731,
+    "peak_vram_mb": 1457.04443359375
+  },
+  "Moondream2": {
+    "total_params": 1927237104,
+    "clip_score_mean": 0.2811827604077137,
+    "clip_score_std": 0.027213488882622785,
+    "n_samples": 373,
+    "n_truncated_to_77_tokens": 369,
+    "mean_latency_ms": 1485.678750835359,
+    "p50_latency_ms": 1484.231123700738,
+    "p95_latency_ms": 1922.586366161704,
+    "p99_latency_ms": 1939.1409411467612,
+    "peak_vram_mb": 4796.99560546875
+  },
+  "Qwen2.5-VL-3B-Instruct": {
+    "total_params": 3754622976,
+    "clip_score_mean": 0.28290734841580684,
+    "clip_score_std": 0.029234684527068462,
+    "n_samples": 373,
+    "n_truncated_to_77_tokens": 0,
+    "mean_latency_ms": 2569.838279634714,
+    "p50_latency_ms": 2565.6521022319794,
+    "p95_latency_ms": 2579.8246822319925,
+    "p99_latency_ms": 2661.6990882903333,
+    "peak_vram_mb": 8289.091796875
+  }
+}

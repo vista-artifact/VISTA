@@ -1,0 +1,82 @@
+{
+  "account": "tier",
+  "max_new_tokens": 72,
+  "train_precision": "bf16",
+  "n_train": 1430,
+  "n_test": 373,
+  "eval_only": true,
+  "C_adapter_bf16": {
+    "clip_score_mean": 0.29522192062705194,
+    "clip_score_std": 0.028542690105953956,
+    "n_samples": 373,
+    "account_line_found_rate": 0.9946380697050938,
+    "tier_accuracy": 0.5764075067024129,
+    "tier_within_one_accuracy": 0.8954423592493298,
+    "tier_majority_class_accuracy": 0.257372654155496,
+    "tier_macro_recall": 0.5061588893540897,
+    "tier_accuracy_per_group": {
+      "Real_2_UAVs": 0.36885245901639346,
+      "Sim_3_UAVs": 0.7348837209302326,
+      "Sim_5_UAVs": 0.3333333333333333
+    },
+    "tier_recall_per_tier": {
+      "minimal": 0.7446808510638298,
+      "low": 0.625,
+      "moderate": 0.6875,
+      "high": 0.40384615384615385,
+      "extreme": 0.06976744186046512
+    },
+    "tier_confusion": {
+      "extreme": {
+        "extreme": 3,
+        "high": 23,
+        "low": 1,
+        "minimal": 1,
+        "moderate": 14,
+        "none": 1
+      },
+      "high": {
+        "extreme": 2,
+        "high": 21,
+        "low": 4,
+        "minimal": 2,
+        "moderate": 23,
+        "none": 0
+      },
+      "low": {
+        "extreme": 0,
+        "high": 3,
+        "low": 55,
+        "minimal": 14,
+        "moderate": 16,
+        "none": 0
+      },
+      "minimal": {
+        "extreme": 1,
+        "high": 1,
+        "low": 18,
+        "minimal": 70,
+        "moderate": 3,
+        "none": 1
+      },
+      "moderate": {
+        "extreme": 5,
+        "high": 12,
+        "low": 11,
+        "minimal": 2,
+        "moderate": 66,
+        "none": 0
+      }
+    },
+    "run": "C_adapter_bf16",
+    "mean_latency_ms": 2929.5638689771295,
+    "p50_latency_ms": 2928.349587135017,
+    "p95_latency_ms": 2942.0417174696922,
+    "p99_latency_ms": 2948.396943639964,
+    "mean_throughput_tps": 24.57715576016645,
+    "peak_vram_mb": 4699.63525390625
+  },
+  "disk_sizes_mb": {
+    "adapter_only_mb": 10.455194473266602
+  }
+}

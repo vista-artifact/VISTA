@@ -1,0 +1,1712 @@
+{
+  "n_test_pairs": {
+    "reference": {
+      "C1": 344,
+      "C2": 344,
+      "C3": 122,
+      "C5": 344,
+      "C6": 344
+    },
+    "caption": {
+      "C1": 344,
+      "C3": 122,
+      "C5": 344,
+      "C6": 344
+    }
+  },
+  "caption_tier_equals_genuine_test": 0.6831395348837209,
+  "designs": {
+    "model2": {
+      "seeds": [
+        42
+      ],
+      "path": "./saved_cross_encoder_model2_tier/seed42",
+      "metrics": {
+        "reference": {
+          "C1_accuracy": 0.9767441860465116,
+          "C1_n": 344,
+          "C2_accuracy": 1.0,
+          "C2_n": 344,
+          "C3_accuracy": 0.7622950819672131,
+          "C3_n": 122,
+          "C5_accuracy": 0.9738372093023255,
+          "C5_n": 344,
+          "C6_accuracy": 0.029069767441860465,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.9789473684210527,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.01951219512195122,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.04316546762589928,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.00980392156862745,
+          "C6_n_forged_vs_coobserver_dist0": 102,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.02459016393442623,
+          "C6_n_forged_vs_coobserver_dist1": 122,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.05,
+          "C6_n_forged_vs_coobserver_dist2plus": 120,
+          "balanced_accuracy": 0.6615871073031415,
+          "accuracy_all_scored": 0.7600271923861319,
+          "n_scored": 1471,
+          "C1_vs_C3_supra_roc_auc": 0.9813647490820073,
+          "C1_vs_C5_roc_auc": 0.9913551243915629,
+          "C1_vs_C6_roc_auc": 0.574385647647377,
+          "C1_accuracy_Real_2_UAVs": 0.9590163934426229,
+          "C6_accuracy_Real_2_UAVs": 0.06557377049180328,
+          "C1_accuracy_Sim_3_UAVs": 0.9838709677419355,
+          "C6_accuracy_Sim_3_UAVs": 0.010752688172043012,
+          "C1_accuracy_Sim_5_UAVs": 1.0,
+          "C6_accuracy_Sim_5_UAVs": 0.0,
+          "l1_accuracy": 0.9757343550446999,
+          "l1_balanced_accuracy": 0.9765095879232965,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.9709302325581395,
+              "r2": 0.9427055164954028,
+              "r3": 0.9153012863647224,
+              "r4": 0.8886936908308642,
+              "r5": 0.8628595719113623
+            },
+            "kappa1": {
+              "r1": 0.9806201550387597,
+              "r2": 0.961615888468241,
+              "r3": 0.9429799216374611,
+              "r4": 0.9247051169545646,
+              "r5": 0.9067844751531194
+            },
+            "kappa2": {
+              "r1": 0.9903100775193798,
+              "r2": 0.98071404963644,
+              "r3": 0.9712110065198079,
+              "r4": 0.9618000471543059,
+              "r5": 0.9524802792555238
+            }
+          }
+        },
+        "caption": {
+          "C1_accuracy": 0.6133720930232558,
+          "C1_n": 344,
+          "C3_accuracy": 0.8278688524590164,
+          "C3_n": 122,
+          "C5_accuracy": 0.8808139534883721,
+          "C5_n": 344,
+          "C6_accuracy": 0.4127906976744186,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.8736842105263158,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.4146341463414634,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.41007194244604317,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.33707865168539325,
+          "C6_n_forged_vs_coobserver_dist0": 89,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.3873239436619718,
+          "C6_n_forged_vs_coobserver_dist1": 142,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.504424778761062,
+          "C6_n_forged_vs_coobserver_dist2plus": 113,
+          "balanced_accuracy": 0.6332823337413301,
+          "accuracy_all_scored": 0.6557231588287489,
+          "n_scored": 1127,
+          "C1_vs_C3_supra_roc_auc": 0.8539167686658506,
+          "C1_vs_C5_roc_auc": 0.7614419956733369,
+          "C1_vs_C6_roc_auc": 0.5277303610059492,
+          "C1_accuracy_Real_2_UAVs": 0.4098360655737705,
+          "C6_accuracy_Real_2_UAVs": 0.6147540983606558,
+          "C1_accuracy_Sim_3_UAVs": 0.7580645161290323,
+          "C6_accuracy_Sim_3_UAVs": 0.26881720430107525,
+          "C1_accuracy_Sim_5_UAVs": 0.5555555555555556,
+          "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+          "l1_accuracy": 0.7624521072796935,
+          "l1_balanced_accuracy": 0.7892900856793146,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.5872093023255813,
+              "r2": 0.34481476473769596,
+              "r3": 0.20247843743318192,
+              "r4": 0.11889722198111262,
+              "r5": 0.06981755476797892
+            },
+            "kappa1": {
+              "r1": 0.7248062015503876,
+              "r2": 0.525344029805901,
+              "r3": 0.3807726107507887,
+              "r4": 0.2759863496527034,
+              "r5": 0.2000366177715331
+            },
+            "kappa2": {
+              "r1": 0.8624031007751938,
+              "r2": 0.743739108226669,
+              "r3": 0.6414029131024568,
+              "r4": 0.5531478611058009,
+              "r5": 0.47703643060480894
+            }
+          }
+        }
+      }
+    },
+    "model3_l2": {
+      "seeds": [
+        42
+      ],
+      "path": "./saved_cross_encoder_model3_l2/seed42",
+      "metrics": {
+        "reference": {
+          "C1_accuracy": 0.936046511627907,
+          "C1_n": 344,
+          "C2_accuracy": 1.0,
+          "C2_n": 344,
+          "C3_accuracy": 0.7704918032786885,
+          "C3_n": 122,
+          "C5_accuracy": 0.9593023255813954,
+          "C5_n": 344,
+          "C6_accuracy": 0.6686046511627907,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.9789473684210527,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.6048780487804878,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.762589928057554,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.5686274509803921,
+          "C6_n_forged_vs_coobserver_dist0": 102,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.6147540983606558,
+          "C6_n_forged_vs_coobserver_dist1": 122,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8083333333333333,
+          "C6_n_forged_vs_coobserver_dist2plus": 120,
+          "balanced_accuracy": 0.8611995104039168,
+          "accuracy_all_scored": 0.8966689326988443,
+          "n_scored": 1471,
+          "C1_vs_C3_supra_roc_auc": 0.981609547123623,
+          "C1_vs_C5_roc_auc": 0.9816708355868037,
+          "C1_vs_C6_roc_auc": 0.8913010411032991,
+          "C1_accuracy_Real_2_UAVs": 0.8934426229508197,
+          "C6_accuracy_Real_2_UAVs": 0.6721311475409836,
+          "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+          "C6_accuracy_Sim_3_UAVs": 0.7365591397849462,
+          "C1_accuracy_Sim_5_UAVs": 0.8888888888888888,
+          "C6_accuracy_Sim_5_UAVs": 0.3055555555555556,
+          "l1_accuracy": 0.9514687100893997,
+          "l1_balanced_accuracy": 0.9580987352101183,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.33139534883720934,
+              "r2": 0.10982287723093566,
+              "r3": 0.03639479071025194,
+              "r4": 0.012061064363281167,
+              "r5": 0.003996980632017596
+            },
+            "kappa1": {
+              "r1": 0.554263565891473,
+              "r2": 0.3072081004747312,
+              "r3": 0.1702742572398704,
+              "r4": 0.09437681699729254,
+              "r5": 0.05230963112640634
+            },
+            "kappa2": {
+              "r1": 0.7771317829457365,
+              "r2": 0.6039338080644193,
+              "r3": 0.46933615704231035,
+              "r4": 0.3647360445231908,
+              "r5": 0.2834479725848828
+            }
+          }
+        },
+        "caption": {
+          "C1_accuracy": 0.4273255813953488,
+          "C1_n": 344,
+          "C3_accuracy": 0.7704918032786885,
+          "C3_n": 122,
+          "C5_accuracy": 0.9215116279069767,
+          "C5_n": 344,
+          "C6_accuracy": 0.813953488372093,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.8631578947368421,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.824390243902439,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.7985611510791367,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.7865168539325843,
+          "C6_n_forged_vs_coobserver_dist0": 89,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.8098591549295775,
+          "C6_n_forged_vs_coobserver_dist1": 142,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8407079646017699,
+          "C6_n_forged_vs_coobserver_dist2plus": 113,
+          "balanced_accuracy": 0.7014789881680947,
+          "accuracy_all_scored": 0.7329192546583851,
+          "n_scored": 1127,
+          "C1_vs_C3_supra_roc_auc": 0.7115055079559364,
+          "C1_vs_C5_roc_auc": 0.7411354110329909,
+          "C1_vs_C6_roc_auc": 0.673607355327204,
+          "C1_accuracy_Real_2_UAVs": 0.39344262295081966,
+          "C6_accuracy_Real_2_UAVs": 0.7459016393442623,
+          "C1_accuracy_Sim_3_UAVs": 0.4946236559139785,
+          "C6_accuracy_Sim_3_UAVs": 0.8440860215053764,
+          "C1_accuracy_Sim_5_UAVs": 0.19444444444444445,
+          "C6_accuracy_Sim_5_UAVs": 0.8888888888888888,
+          "l1_accuracy": 0.6973180076628352,
+          "l1_balanced_accuracy": 0.7373317013463893,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.18604651162790697,
+              "r2": 0.03461330448891292,
+              "r3": 0.006439684556076823,
+              "r4": 0.0011980808476421997,
+              "r5": 0.00022289876235203715
+            },
+            "kappa1": {
+              "r1": 0.4573643410852713,
+              "r2": 0.20918214049636438,
+              "r3": 0.09567245185492634,
+              "r4": 0.043757167902640726,
+              "r5": 0.02001296826554886
+            },
+            "kappa2": {
+              "r1": 0.7286821705426356,
+              "r2": 0.5309777056667268,
+              "r3": 0.38691398707497915,
+              "r4": 0.28193732391510107,
+              "r5": 0.20544270114743796
+            }
+          }
+        }
+      }
+    },
+    "model2_mix": {
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_train_pairs": 7836,
+      "metrics": {
+        "reference": {
+          "C1_accuracy": 0.9680232558139535,
+          "C1_n": 344,
+          "C2_accuracy": 1.0,
+          "C2_n": 344,
+          "C3_accuracy": 0.7540983606557377,
+          "C3_n": 122,
+          "C5_accuracy": 0.9738372093023255,
+          "C5_n": 344,
+          "C6_accuracy": 0.03488372093023256,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.968421052631579,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.02926829268292683,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.04316546762589928,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.0196078431372549,
+          "C6_n_forged_vs_coobserver_dist0": 102,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.03278688524590164,
+          "C6_n_forged_vs_coobserver_dist1": 122,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.05,
+          "C6_n_forged_vs_coobserver_dist2plus": 120,
+          "balanced_accuracy": 0.657109343125255,
+          "accuracy_all_scored": 0.7586675730795377,
+          "n_scored": 1471,
+          "C1_vs_C3_supra_roc_auc": 0.974204406364749,
+          "C1_vs_C5_roc_auc": 0.9844257030827473,
+          "C1_vs_C6_roc_auc": 0.557062094375338,
+          "C1_accuracy_Real_2_UAVs": 0.9590163934426229,
+          "C6_accuracy_Real_2_UAVs": 0.06557377049180328,
+          "C1_accuracy_Sim_3_UAVs": 0.967741935483871,
+          "C6_accuracy_Sim_3_UAVs": 0.021505376344086023,
+          "C1_accuracy_Sim_5_UAVs": 1.0,
+          "C6_accuracy_Sim_5_UAVs": 0.0,
+          "l1_accuracy": 0.9706257982120051,
+          "l1_balanced_accuracy": 0.970093839249286,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.9651162790697675,
+              "r2": 0.9314494321254734,
+              "r3": 0.8989570100745847,
+              "r4": 0.8675980446068667,
+              "r5": 0.8373329965391854
+            },
+            "kappa1": {
+              "r1": 0.9767441860465118,
+              "r2": 0.9540292049756629,
+              "r3": 0.9318424792785546,
+              "r4": 0.9101717239464954,
+              "r5": 0.88900493966867
+            },
+            "kappa2": {
+              "r1": 0.9883720930232558,
+              "r2": 0.9768793942671714,
+              "r3": 0.9655203315431345,
+              "r4": 0.9542933509437957,
+              "r5": 0.9431969166304958
+            }
+          }
+        },
+        "caption": {
+          "C1_accuracy": 0.6918604651162791,
+          "C1_n": 344,
+          "C3_accuracy": 0.7377049180327869,
+          "C3_n": 122,
+          "C5_accuracy": 0.8313953488372093,
+          "C5_n": 344,
+          "C6_accuracy": 0.3081395348837209,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.8631578947368421,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.2975609756097561,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.3237410071942446,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.2247191011235955,
+          "C6_n_forged_vs_coobserver_dist0": 89,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.31690140845070425,
+          "C6_n_forged_vs_coobserver_dist1": 142,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.36283185840707965,
+          "C6_n_forged_vs_coobserver_dist2plus": 113,
+          "balanced_accuracy": 0.6210526315789474,
+          "accuracy_all_scored": 0.6317657497781721,
+          "n_scored": 1127,
+          "C1_vs_C3_supra_roc_auc": 0.7954406364749083,
+          "C1_vs_C5_roc_auc": 0.8003228096268253,
+          "C1_vs_C6_roc_auc": 0.5359315846403462,
+          "C1_accuracy_Real_2_UAVs": 0.6065573770491803,
+          "C6_accuracy_Real_2_UAVs": 0.3770491803278688,
+          "C1_accuracy_Sim_3_UAVs": 0.7741935483870968,
+          "C6_accuracy_Sim_3_UAVs": 0.23118279569892472,
+          "C1_accuracy_Sim_5_UAVs": 0.5555555555555556,
+          "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+          "l1_accuracy": 0.7739463601532567,
+          "l1_balanced_accuracy": 0.7954712362301102,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.6918604651162791,
+              "r2": 0.47867090319091404,
+              "r3": 0.3311734737192952,
+              "r4": 0.22912583356160537,
+              "r5": 0.15852310577808745
+            },
+            "kappa1": {
+              "r1": 0.7945736434108528,
+              "r2": 0.6313472748031971,
+              "r3": 0.5016519043978892,
+              "r4": 0.3985993814014236,
+              "r5": 0.3167165627414413
+            },
+            "kappa2": {
+              "r1": 0.8972868217054264,
+              "r2": 0.8051236404062256,
+              "r3": 0.7224268323800048,
+              "r4": 0.6482240763409733,
+              "r5": 0.5816429212129277
+            }
+          }
+        }
+      },
+      "metrics_per_seed": {
+        "reference": [
+          {
+            "C1_accuracy": 0.9680232558139535,
+            "C1_n": 344,
+            "C2_accuracy": 1.0,
+            "C2_n": 344,
+            "C3_accuracy": 0.7540983606557377,
+            "C3_n": 122,
+            "C5_accuracy": 0.9738372093023255,
+            "C5_n": 344,
+            "C6_accuracy": 0.03488372093023256,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.968421052631579,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.02926829268292683,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.04316546762589928,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.0196078431372549,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.03278688524590164,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.05,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.657109343125255,
+            "accuracy_all_scored": 0.7586675730795377,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.974204406364749,
+            "C1_vs_C5_roc_auc": 0.9844257030827473,
+            "C1_vs_C6_roc_auc": 0.557062094375338,
+            "C1_accuracy_Real_2_UAVs": 0.9590163934426229,
+            "C6_accuracy_Real_2_UAVs": 0.06557377049180328,
+            "C1_accuracy_Sim_3_UAVs": 0.967741935483871,
+            "C6_accuracy_Sim_3_UAVs": 0.021505376344086023,
+            "C1_accuracy_Sim_5_UAVs": 1.0,
+            "C6_accuracy_Sim_5_UAVs": 0.0,
+            "l1_accuracy": 0.9706257982120051,
+            "l1_balanced_accuracy": 0.970093839249286,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.9651162790697675,
+                "r2": 0.9314494321254734,
+                "r3": 0.8989570100745847,
+                "r4": 0.8675980446068667,
+                "r5": 0.8373329965391854
+              },
+              "kappa1": {
+                "r1": 0.9767441860465118,
+                "r2": 0.9540292049756629,
+                "r3": 0.9318424792785546,
+                "r4": 0.9101717239464954,
+                "r5": 0.88900493966867
+              },
+              "kappa2": {
+                "r1": 0.9883720930232558,
+                "r2": 0.9768793942671714,
+                "r3": 0.9655203315431345,
+                "r4": 0.9542933509437957,
+                "r5": 0.9431969166304958
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.9651162790697675,
+            "C1_n": 344,
+            "C2_accuracy": 1.0,
+            "C2_n": 344,
+            "C3_accuracy": 0.7622950819672131,
+            "C3_n": 122,
+            "C5_accuracy": 0.9854651162790697,
+            "C5_n": 344,
+            "C6_accuracy": 0.0436046511627907,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.9789473684210527,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.03414634146341464,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.05755395683453238,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.0196078431372549,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.04918032786885246,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.058333333333333334,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.6625560995512036,
+            "accuracy_all_scored": 0.7634262406526172,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.975015299877601,
+            "C1_vs_C5_roc_auc": 0.9850806179015683,
+            "C1_vs_C6_roc_auc": 0.5511213831800973,
+            "C1_accuracy_Real_2_UAVs": 0.9508196721311475,
+            "C6_accuracy_Real_2_UAVs": 0.09016393442622951,
+            "C1_accuracy_Sim_3_UAVs": 0.967741935483871,
+            "C6_accuracy_Sim_3_UAVs": 0.021505376344086023,
+            "C1_accuracy_Sim_5_UAVs": 1.0,
+            "C6_accuracy_Sim_5_UAVs": 0.0,
+            "l1_accuracy": 0.9757343550446999,
+            "l1_balanced_accuracy": 0.9765095879232967,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.9563953488372093,
+                "r2": 0.9146920632774473,
+                "r3": 0.874807234936861,
+                "r4": 0.8366615706227537,
+                "r5": 0.800179234694436
+              },
+              "kappa1": {
+                "r1": 0.9709302325581397,
+                "r2": 0.9427055164954032,
+                "r3": 0.9153012863647231,
+                "r4": 0.888693690830865,
+                "r5": 0.8628595719113633
+              },
+              "kappa2": {
+                "r1": 0.9854651162790697,
+                "r2": 0.9711414954029205,
+                "r3": 0.9570260666906687,
+                "r4": 0.9431158040934206,
+                "r5": 0.9294077255455511
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.9680232558139535,
+            "C1_n": 344,
+            "C2_accuracy": 0.997093023255814,
+            "C2_n": 344,
+            "C3_accuracy": 0.7622950819672131,
+            "C3_n": 122,
+            "C5_accuracy": 0.9883720930232558,
+            "C5_n": 344,
+            "C6_accuracy": 0.0436046511627907,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.9789473684210527,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.03414634146341464,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.05755395683453238,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.0196078431372549,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.04918032786885246,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.058333333333333334,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.6635250917992657,
+            "accuracy_all_scored": 0.7641060503059144,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.9792227662178702,
+            "C1_vs_C5_roc_auc": 0.9892847485127094,
+            "C1_vs_C6_roc_auc": 0.5675238304488913,
+            "C1_accuracy_Real_2_UAVs": 0.9508196721311475,
+            "C6_accuracy_Real_2_UAVs": 0.09016393442622951,
+            "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+            "C6_accuracy_Sim_3_UAVs": 0.021505376344086023,
+            "C1_accuracy_Sim_5_UAVs": 1.0,
+            "C6_accuracy_Sim_5_UAVs": 0.0,
+            "l1_accuracy": 0.9782886334610472,
+            "l1_balanced_accuracy": 0.9784475724194207,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.9563953488372093,
+                "r2": 0.9146920632774473,
+                "r3": 0.874807234936861,
+                "r4": 0.8366615706227537,
+                "r5": 0.800179234694436
+              },
+              "kappa1": {
+                "r1": 0.9709302325581397,
+                "r2": 0.9427055164954032,
+                "r3": 0.9153012863647231,
+                "r4": 0.888693690830865,
+                "r5": 0.8628595719113633
+              },
+              "kappa2": {
+                "r1": 0.9854651162790697,
+                "r2": 0.9711414954029205,
+                "r3": 0.9570260666906687,
+                "r4": 0.9431158040934206,
+                "r5": 0.9294077255455511
+              }
+            }
+          }
+        ],
+        "caption": [
+          {
+            "C1_accuracy": 0.6918604651162791,
+            "C1_n": 344,
+            "C3_accuracy": 0.7377049180327869,
+            "C3_n": 122,
+            "C5_accuracy": 0.8313953488372093,
+            "C5_n": 344,
+            "C6_accuracy": 0.3081395348837209,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8631578947368421,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.2975609756097561,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.3237410071942446,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.2247191011235955,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.31690140845070425,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.36283185840707965,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.6210526315789474,
+            "accuracy_all_scored": 0.6317657497781721,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.7954406364749083,
+            "C1_vs_C5_roc_auc": 0.8003228096268253,
+            "C1_vs_C6_roc_auc": 0.5359315846403462,
+            "C1_accuracy_Real_2_UAVs": 0.6065573770491803,
+            "C6_accuracy_Real_2_UAVs": 0.3770491803278688,
+            "C1_accuracy_Sim_3_UAVs": 0.7741935483870968,
+            "C6_accuracy_Sim_3_UAVs": 0.23118279569892472,
+            "C1_accuracy_Sim_5_UAVs": 0.5555555555555556,
+            "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+            "l1_accuracy": 0.7739463601532567,
+            "l1_balanced_accuracy": 0.7954712362301102,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.6918604651162791,
+                "r2": 0.47867090319091404,
+                "r3": 0.3311734737192952,
+                "r4": 0.22912583356160537,
+                "r5": 0.15852310577808745
+              },
+              "kappa1": {
+                "r1": 0.7945736434108528,
+                "r2": 0.6313472748031971,
+                "r3": 0.5016519043978892,
+                "r4": 0.3985993814014236,
+                "r5": 0.3167165627414413
+              },
+              "kappa2": {
+                "r1": 0.8972868217054264,
+                "r2": 0.8051236404062256,
+                "r3": 0.7224268323800048,
+                "r4": 0.6482240763409733,
+                "r5": 0.5816429212129277
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.6918604651162791,
+            "C1_n": 344,
+            "C3_accuracy": 0.7213114754098361,
+            "C3_n": 122,
+            "C5_accuracy": 0.8604651162790697,
+            "C5_n": 344,
+            "C6_accuracy": 0.31976744186046513,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8421052631578947,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.33170731707317075,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.302158273381295,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.2696629213483146,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.3380281690140845,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.336283185840708,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.6179110567115463,
+            "accuracy_all_scored": 0.642413487133984,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.8060893512851897,
+            "C1_vs_C5_roc_auc": 0.809804286100595,
+            "C1_vs_C6_roc_auc": 0.5322133585722011,
+            "C1_accuracy_Real_2_UAVs": 0.6147540983606558,
+            "C6_accuracy_Real_2_UAVs": 0.3770491803278688,
+            "C1_accuracy_Sim_3_UAVs": 0.7688172043010753,
+            "C6_accuracy_Sim_3_UAVs": 0.25268817204301075,
+            "C1_accuracy_Sim_5_UAVs": 0.5555555555555556,
+            "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+            "l1_accuracy": 0.7841634738186463,
+            "l1_balanced_accuracy": 0.7981436148510811,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.6802325581395349,
+                "r2": 0.4627163331530557,
+                "r3": 0.3147547149936483,
+                "r4": 0.21410640496660963,
+                "r5": 0.1456421475644961
+              },
+              "kappa1": {
+                "r1": 0.7868217054263567,
+                "r2": 0.6190883961300404,
+                "r3": 0.4871121876527062,
+                "r4": 0.38327044222286577,
+                "r5": 0.3015655029893091
+              },
+              "kappa2": {
+                "r1": 0.8934108527131783,
+                "r2": 0.7981829517456884,
+                "r3": 0.7131053115402372,
+                "r4": 0.6370960244574599,
+                "r5": 0.5691885024707152
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.6947674418604651,
+            "C1_n": 344,
+            "C3_accuracy": 0.7377049180327869,
+            "C3_n": 122,
+            "C5_accuracy": 0.8488372093023255,
+            "C5_n": 344,
+            "C6_accuracy": 0.30523255813953487,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8631578947368421,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.3024390243902439,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.30935251798561153,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.2247191011235955,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.323943661971831,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.34513274336283184,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.6210526315789474,
+            "accuracy_all_scored": 0.637089618456078,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.8237454100367196,
+            "C1_vs_C5_roc_auc": 0.7926919956733369,
+            "C1_vs_C6_roc_auc": 0.5198037790697674,
+            "C1_accuracy_Real_2_UAVs": 0.6147540983606558,
+            "C6_accuracy_Real_2_UAVs": 0.3770491803278688,
+            "C1_accuracy_Sim_3_UAVs": 0.7741935483870968,
+            "C6_accuracy_Sim_3_UAVs": 0.22580645161290322,
+            "C1_accuracy_Sim_5_UAVs": 0.5555555555555556,
+            "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+            "l1_accuracy": 0.7828863346104725,
+            "l1_balanced_accuracy": 0.8022541819665442,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.6947674418604651,
+                "r2": 0.4827017982693348,
+                "r3": 0.33536549356503204,
+                "r4": 0.23300102605244957,
+                "r5": 0.16188152682132398
+              },
+              "kappa1": {
+                "r1": 0.7965116279069768,
+                "r2": 0.6344307733910223,
+                "r3": 0.5053314881079655,
+                "r4": 0.4025024062255307,
+                "r5": 0.32059784681917275
+              },
+              "kappa2": {
+                "r1": 0.8982558139534884,
+                "r2": 0.806863507301244,
+                "r3": 0.7247698365002454,
+                "r4": 0.6510287194144646,
+                "r5": 0.5847903322647371
+              }
+            }
+          }
+        ]
+      },
+      "mean_std": {
+        "reference": {
+          "C1_accuracy": {
+            "mean": 0.9670542635658915,
+            "std": 0.0013703619790436993
+          },
+          "C2_accuracy": {
+            "mean": 0.9990310077519379,
+            "std": 0.0013703619790436993
+          },
+          "C3_accuracy": {
+            "mean": 0.7595628415300545,
+            "std": 0.0038639714818937067
+          },
+          "C5_accuracy": {
+            "mean": 0.9825581395348837,
+            "std": 0.00627978749845724
+          },
+          "C6_accuracy": {
+            "mean": 0.04069767441860465,
+            "std": 0.004111085937131091
+          },
+          "C3_supra_accuracy": {
+            "mean": 0.9754385964912281,
+            "std": 0.004962152850431927
+          },
+          "C6_accuracy_forged_vs_genuine_dist1": {
+            "mean": 0.032520325203252036,
+            "std": 0.002299534247761131
+          },
+          "C6_accuracy_forged_vs_genuine_dist2plus": {
+            "mean": 0.052757793764988015,
+            "std": 0.006782798860302614
+          },
+          "C6_accuracy_forged_vs_coobserver_dist0": {
+            "mean": 0.0196078431372549,
+            "std": 0.0
+          },
+          "C6_accuracy_forged_vs_coobserver_dist1": {
+            "mean": 0.04371584699453552,
+            "std": 0.007727942963787404
+          },
+          "C6_accuracy_forged_vs_coobserver_dist2plus": {
+            "mean": 0.05555555555555556,
+            "std": 0.00392837100659193
+          },
+          "balanced_accuracy": {
+            "mean": 0.6610635114919081,
+            "std": 0.0028238652113820833
+          },
+          "accuracy_all_scored": {
+            "mean": 0.7620666213460231,
+            "std": 0.0024194602882464072
+          },
+          "C1_vs_C3_supra_roc_auc": {
+            "mean": 0.9761474908200735,
+            "std": 0.0021996024112729876
+          },
+          "C1_vs_C5_roc_auc": {
+            "mean": 0.9862636898323416,
+            "std": 0.002152877921550085
+          },
+          "C1_vs_C6_roc_auc": {
+            "mean": 0.5585691026681089,
+            "std": 0.0067805297038531455
+          },
+          "C1_accuracy_Real_2_UAVs": {
+            "mean": 0.953551912568306,
+            "std": 0.0038639714818937063
+          },
+          "C6_accuracy_Real_2_UAVs": {
+            "mean": 0.08196721311475409,
+            "std": 0.011591914445681107
+          },
+          "C1_accuracy_Sim_3_UAVs": {
+            "mean": 0.9695340501792115,
+            "std": 0.0025344329074786626
+          },
+          "C6_accuracy_Sim_3_UAVs": {
+            "mean": 0.02150537634408602,
+            "std": 3.469446951953614e-18
+          },
+          "C1_accuracy_Sim_5_UAVs": {
+            "mean": 1.0,
+            "std": 0.0
+          },
+          "C6_accuracy_Sim_5_UAVs": {
+            "mean": 0.0,
+            "std": 0.0
+          },
+          "l1_accuracy": {
+            "mean": 0.9748829289059174,
+            "std": 0.0031857449014677896
+          },
+          "l1_balanced_accuracy": {
+            "mean": 0.9750169998640011,
+            "std": 0.003569974678296352
+          }
+        },
+        "caption": {
+          "C1_accuracy": {
+            "mean": 0.6928294573643411,
+            "std": 0.0013703619790436993
+          },
+          "C3_accuracy": {
+            "mean": 0.73224043715847,
+            "std": 0.0077279429637874125
+          },
+          "C5_accuracy": {
+            "mean": 0.8468992248062014,
+            "std": 0.011946538765443725
+          },
+          "C6_accuracy": {
+            "mean": 0.311046511627907,
+            "std": 0.00627978749845724
+          },
+          "C3_supra_accuracy": {
+            "mean": 0.856140350877193,
+            "std": 0.009924305700863854
+          },
+          "C6_accuracy_forged_vs_genuine_dist1": {
+            "mean": 0.3105691056910569,
+            "std": 0.01507905446422067
+          },
+          "C6_accuracy_forged_vs_genuine_dist2plus": {
+            "mean": 0.3117505995203837,
+            "std": 0.008972799488666514
+          },
+          "C6_accuracy_forged_vs_coobserver_dist0": {
+            "mean": 0.2397003745318352,
+            "std": 0.021186720035551984
+          },
+          "C6_accuracy_forged_vs_coobserver_dist1": {
+            "mean": 0.32629107981220656,
+            "std": 0.008783233302286236
+          },
+          "C6_accuracy_forged_vs_coobserver_dist2plus": {
+            "mean": 0.34808259587020646,
+            "std": 0.011037337424111919
+          },
+          "balanced_accuracy": {
+            "mean": 0.6200054399564804,
+            "std": 0.0014809525948963529
+          },
+          "accuracy_all_scored": {
+            "mean": 0.637089618456078,
+            "std": 0.004346920572818432
+          },
+          "C1_vs_C3_supra_roc_auc": {
+            "mean": 0.8084251325989392,
+            "std": 0.011672816208484857
+          },
+          "C1_vs_C5_roc_auc": {
+            "mean": 0.8009396971335857,
+            "std": 0.006999668257077357
+          },
+          "C1_vs_C6_roc_auc": {
+            "mean": 0.5293162407607716,
+            "std": 0.006895481459650461
+          },
+          "C1_accuracy_Real_2_UAVs": {
+            "mean": 0.6120218579234972,
+            "std": 0.0038639714818937067
+          },
+          "C6_accuracy_Real_2_UAVs": {
+            "mean": 0.3770491803278688,
+            "std": 0.0
+          },
+          "C1_accuracy_Sim_3_UAVs": {
+            "mean": 0.7724014336917563,
+            "std": 0.0025344329074786626
+          },
+          "C6_accuracy_Sim_3_UAVs": {
+            "mean": 0.23655913978494625,
+            "std": 0.011614230642307995
+          },
+          "C1_accuracy_Sim_5_UAVs": {
+            "mean": 0.5555555555555556,
+            "std": 0.0
+          },
+          "C6_accuracy_Sim_5_UAVs": {
+            "mean": 0.47222222222222215,
+            "std": 5.551115123125783e-17
+          },
+          "l1_accuracy": {
+            "mean": 0.7803320561941253,
+            "std": 0.0045453717548026165
+          },
+          "l1_balanced_accuracy": {
+            "mean": 0.7986230110159118,
+            "std": 0.00278979733170624
+          }
+        }
+      }
+    },
+    "model3_l2_mix": {
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "n_train_pairs": 13060,
+      "metrics": {
+        "reference": {
+          "C1_accuracy": 0.9447674418604651,
+          "C1_n": 344,
+          "C2_accuracy": 0.997093023255814,
+          "C2_n": 344,
+          "C3_accuracy": 0.7622950819672131,
+          "C3_n": 122,
+          "C5_accuracy": 0.9767441860465116,
+          "C5_n": 344,
+          "C6_accuracy": 0.7063953488372093,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.968421052631579,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.6585365853658537,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.7769784172661871,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.6568627450980392,
+          "C6_n_forged_vs_coobserver_dist0": 102,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.6557377049180327,
+          "C6_n_forged_vs_coobserver_dist1": 122,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8,
+          "C6_n_forged_vs_coobserver_dist2plus": 120,
+          "balanced_accuracy": 0.8731946144430845,
+          "accuracy_all_scored": 0.9102651257647859,
+          "n_scored": 1471,
+          "C1_vs_C3_supra_roc_auc": 0.9914014687882496,
+          "C1_vs_C5_roc_auc": 0.9832975594916171,
+          "C1_vs_C6_roc_auc": 0.8985727082206598,
+          "C1_accuracy_Real_2_UAVs": 0.8934426229508197,
+          "C6_accuracy_Real_2_UAVs": 0.7459016393442623,
+          "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+          "C6_accuracy_Sim_3_UAVs": 0.7688172043010753,
+          "C1_accuracy_Sim_5_UAVs": 0.9722222222222222,
+          "C6_accuracy_Sim_5_UAVs": 0.25,
+          "l1_accuracy": 0.9616858237547893,
+          "l1_balanced_accuracy": 0.9633108935128519,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.29360465116279066,
+              "r2": 0.08620369118442399,
+              "r3": 0.02530980467914774,
+              "r4": 0.007431076373819539,
+              "r5": 0.0021817985864993413
+            },
+            "kappa1": {
+              "r1": 0.5290697674418604,
+              "r2": 0.27991481882098423,
+              "r3": 0.14809446809714863,
+              "r4": 0.07835230579558444,
+              "r5": 0.04145383620580339
+            },
+            "kappa2": {
+              "r1": 0.7645348837209301,
+              "r2": 0.5845135884261762,
+              "r3": 0.44688102836071025,
+              "r4": 0.34165613505484527,
+              "r5": 0.2612080334866985
+            }
+          }
+        },
+        "caption": {
+          "C1_accuracy": 0.7151162790697675,
+          "C1_n": 344,
+          "C3_accuracy": 0.7213114754098361,
+          "C3_n": 122,
+          "C5_accuracy": 0.7325581395348837,
+          "C5_n": 344,
+          "C6_accuracy": 0.7238372093023255,
+          "C6_n": 344,
+          "C3_supra_accuracy": 0.8421052631578947,
+          "C3_supra_n": 95,
+          "C6_accuracy_forged_vs_genuine_dist1": 0.7073170731707317,
+          "C6_n_forged_vs_genuine_dist1": 205,
+          "C6_accuracy_forged_vs_genuine_dist2plus": 0.7482014388489209,
+          "C6_n_forged_vs_genuine_dist2plus": 139,
+          "C6_accuracy_forged_vs_coobserver_dist0": 0.6966292134831461,
+          "C6_n_forged_vs_coobserver_dist0": 89,
+          "C6_accuracy_forged_vs_coobserver_dist1": 0.7394366197183099,
+          "C6_n_forged_vs_coobserver_dist1": 142,
+          "C6_accuracy_forged_vs_coobserver_dist2plus": 0.7256637168141593,
+          "C6_n_forged_vs_coobserver_dist2plus": 113,
+          "balanced_accuracy": 0.7603529171766624,
+          "accuracy_all_scored": 0.7338065661047027,
+          "n_scored": 1127,
+          "C1_vs_C3_supra_roc_auc": 0.8689259485924113,
+          "C1_vs_C5_roc_auc": 0.7893878447809626,
+          "C1_vs_C6_roc_auc": 0.8109746822606815,
+          "C1_accuracy_Real_2_UAVs": 0.5327868852459017,
+          "C6_accuracy_Real_2_UAVs": 0.639344262295082,
+          "C1_accuracy_Sim_3_UAVs": 0.8870967741935484,
+          "C6_accuracy_Sim_3_UAVs": 0.7903225806451613,
+          "C1_accuracy_Sim_5_UAVs": 0.4444444444444444,
+          "C6_accuracy_Sim_5_UAVs": 0.6666666666666666,
+          "l1_accuracy": 0.7381864623243933,
+          "l1_balanced_accuracy": 0.7632598939208486,
+          "l1_n": 783,
+          "l3_evasion": {
+            "kappa0": {
+              "r1": 0.27616279069767447,
+              "r2": 0.07626588696592755,
+              "r3": 0.02106180017954395,
+              "r4": 0.0058164855146996385,
+              "r5": 0.0016062968717920516
+            },
+            "kappa1": {
+              "r1": 0.5174418604651163,
+              "r2": 0.2677460789616009,
+              "r3": 0.1385430292301307,
+              "r4": 0.07168796279931182,
+              "r5": 0.037094352843829954
+            },
+            "kappa2": {
+              "r1": 0.7587209302325582,
+              "r2": 0.5756574499729584,
+              "r3": 0.4367633559387853,
+              "r4": 0.3313814997093691,
+              "r5": 0.2514260797213527
+            }
+          }
+        }
+      },
+      "metrics_per_seed": {
+        "reference": [
+          {
+            "C1_accuracy": 0.9447674418604651,
+            "C1_n": 344,
+            "C2_accuracy": 0.997093023255814,
+            "C2_n": 344,
+            "C3_accuracy": 0.7622950819672131,
+            "C3_n": 122,
+            "C5_accuracy": 0.9767441860465116,
+            "C5_n": 344,
+            "C6_accuracy": 0.7063953488372093,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.968421052631579,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.6585365853658537,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.7769784172661871,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.6568627450980392,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.6557377049180327,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.8731946144430845,
+            "accuracy_all_scored": 0.9102651257647859,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.9914014687882496,
+            "C1_vs_C5_roc_auc": 0.9832975594916171,
+            "C1_vs_C6_roc_auc": 0.8985727082206598,
+            "C1_accuracy_Real_2_UAVs": 0.8934426229508197,
+            "C6_accuracy_Real_2_UAVs": 0.7459016393442623,
+            "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+            "C6_accuracy_Sim_3_UAVs": 0.7688172043010753,
+            "C1_accuracy_Sim_5_UAVs": 0.9722222222222222,
+            "C6_accuracy_Sim_5_UAVs": 0.25,
+            "l1_accuracy": 0.9616858237547893,
+            "l1_balanced_accuracy": 0.9633108935128519,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.29360465116279066,
+                "r2": 0.08620369118442399,
+                "r3": 0.02530980467914774,
+                "r4": 0.007431076373819539,
+                "r5": 0.0021817985864993413
+              },
+              "kappa1": {
+                "r1": 0.5290697674418604,
+                "r2": 0.27991481882098423,
+                "r3": 0.14809446809714863,
+                "r4": 0.07835230579558444,
+                "r5": 0.04145383620580339
+              },
+              "kappa2": {
+                "r1": 0.7645348837209301,
+                "r2": 0.5845135884261762,
+                "r3": 0.44688102836071025,
+                "r4": 0.34165613505484527,
+                "r5": 0.2612080334866985
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.9476744186046512,
+            "C1_n": 344,
+            "C2_accuracy": 1.0,
+            "C2_n": 344,
+            "C3_accuracy": 0.7868852459016393,
+            "C3_n": 122,
+            "C5_accuracy": 0.9767441860465116,
+            "C5_n": 344,
+            "C6_accuracy": 0.7180232558139535,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.9789473684210527,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.6731707317073171,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.7841726618705036,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.6470588235294118,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.6639344262295082,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8333333333333334,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.8815483476132191,
+            "accuracy_all_scored": 0.9150237933378654,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.9863984088127294,
+            "C1_vs_C5_roc_auc": 0.9842440170362359,
+            "C1_vs_C6_roc_auc": 0.8984036979448352,
+            "C1_accuracy_Real_2_UAVs": 0.8852459016393442,
+            "C6_accuracy_Real_2_UAVs": 0.7295081967213115,
+            "C1_accuracy_Sim_3_UAVs": 0.9838709677419355,
+            "C6_accuracy_Sim_3_UAVs": 0.7956989247311828,
+            "C1_accuracy_Sim_5_UAVs": 0.9722222222222222,
+            "C6_accuracy_Sim_5_UAVs": 0.2777777777777778,
+            "l1_accuracy": 0.9642401021711366,
+            "l1_balanced_accuracy": 0.9677886576907385,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.28197674418604646,
+                "r2": 0.07951088426176309,
+                "r3": 0.022420220271485516,
+                "r4": 0.006321980716087485,
+                "r5": 0.0017826515391293194
+              },
+              "kappa1": {
+                "r1": 0.5213178294573643,
+                "r2": 0.27177227931013753,
+                "r3": 0.14167973475664145,
+                "r4": 0.07386017180142741,
+                "r5": 0.03850462444686816
+              },
+              "kappa2": {
+                "r1": 0.7606589147286821,
+                "r2": 0.5786019845562165,
+                "r3": 0.4401187576323933,
+                "r4": 0.33478025653239213,
+                "r5": 0.25465358660651916
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.9156976744186046,
+            "C1_n": 344,
+            "C2_accuracy": 0.997093023255814,
+            "C2_n": 344,
+            "C3_accuracy": 0.7950819672131147,
+            "C3_n": 122,
+            "C5_accuracy": 0.9767441860465116,
+            "C5_n": 344,
+            "C6_accuracy": 0.7703488372093024,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.9789473684210527,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.7268292682926829,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.8345323741007195,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.7058823529411765,
+            "C6_n_forged_vs_coobserver_dist0": 102,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.7213114754098361,
+            "C6_n_forged_vs_coobserver_dist1": 122,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.875,
+            "C6_n_forged_vs_coobserver_dist2plus": 120,
+            "balanced_accuracy": 0.8883312933496533,
+            "accuracy_all_scored": 0.9191026512576479,
+            "n_scored": 1471,
+            "C1_vs_C3_supra_roc_auc": 0.9832925336597308,
+            "C1_vs_C5_roc_auc": 0.9866566387236344,
+            "C1_vs_C6_roc_auc": 0.913141393996755,
+            "C1_accuracy_Real_2_UAVs": 0.8360655737704918,
+            "C6_accuracy_Real_2_UAVs": 0.8278688524590164,
+            "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+            "C6_accuracy_Sim_3_UAVs": 0.7903225806451613,
+            "C1_accuracy_Sim_5_UAVs": 0.8888888888888888,
+            "C6_accuracy_Sim_5_UAVs": 0.4722222222222222,
+            "l1_accuracy": 0.9501915708812261,
+            "l1_balanced_accuracy": 0.9571297429620563,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.22965116279069764,
+                "r2": 0.05273965657111951,
+                "r3": 0.012111723456739653,
+                "r4": 0.002781471375239629,
+                "r5": 0.0006387681355928216
+              },
+              "kappa1": {
+                "r1": 0.48643410852713176,
+                "r2": 0.2366181419385854,
+                "r3": 0.11509913493524211,
+                "r4": 0.05598814509446855,
+                "r5": 0.02723454344711551
+              },
+              "kappa2": {
+                "r1": 0.7432170542635659,
+                "r2": 0.5523715897482122,
+                "r3": 0.4105319857915492,
+                "r4": 0.3051143731609673,
+                "r5": 0.2267662056341685
+              }
+            }
+          }
+        ],
+        "caption": [
+          {
+            "C1_accuracy": 0.7151162790697675,
+            "C1_n": 344,
+            "C3_accuracy": 0.7213114754098361,
+            "C3_n": 122,
+            "C5_accuracy": 0.7325581395348837,
+            "C5_n": 344,
+            "C6_accuracy": 0.7238372093023255,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8421052631578947,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.7073170731707317,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.7482014388489209,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.6966292134831461,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.7394366197183099,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.7256637168141593,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.7603529171766624,
+            "accuracy_all_scored": 0.7338065661047027,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.8689259485924113,
+            "C1_vs_C5_roc_auc": 0.7893878447809626,
+            "C1_vs_C6_roc_auc": 0.8109746822606815,
+            "C1_accuracy_Real_2_UAVs": 0.5327868852459017,
+            "C6_accuracy_Real_2_UAVs": 0.639344262295082,
+            "C1_accuracy_Sim_3_UAVs": 0.8870967741935484,
+            "C6_accuracy_Sim_3_UAVs": 0.7903225806451613,
+            "C1_accuracy_Sim_5_UAVs": 0.4444444444444444,
+            "C6_accuracy_Sim_5_UAVs": 0.6666666666666666,
+            "l1_accuracy": 0.7381864623243933,
+            "l1_balanced_accuracy": 0.7632598939208486,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.27616279069767447,
+                "r2": 0.07626588696592755,
+                "r3": 0.02106180017954395,
+                "r4": 0.0058164855146996385,
+                "r5": 0.0016062968717920516
+              },
+              "kappa1": {
+                "r1": 0.5174418604651163,
+                "r2": 0.2677460789616009,
+                "r3": 0.1385430292301307,
+                "r4": 0.07168796279931182,
+                "r5": 0.037094352843829954
+              },
+              "kappa2": {
+                "r1": 0.7587209302325582,
+                "r2": 0.5756574499729584,
+                "r3": 0.4367633559387853,
+                "r4": 0.3313814997093691,
+                "r5": 0.2514260797213527
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.7151162790697675,
+            "C1_n": 344,
+            "C3_accuracy": 0.7295081967213115,
+            "C3_n": 122,
+            "C5_accuracy": 0.7732558139534884,
+            "C5_n": 344,
+            "C6_accuracy": 0.747093023255814,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8526315789473684,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.7219512195121951,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.7841726618705036,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.6853932584269663,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.7535211267605634,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.7876106194690266,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.7716136270909834,
+            "accuracy_all_scored": 0.7542147293700089,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.8348990208078335,
+            "C1_vs_C5_roc_auc": 0.796198958896701,
+            "C1_vs_C6_roc_auc": 0.8208744591671174,
+            "C1_accuracy_Real_2_UAVs": 0.5819672131147541,
+            "C6_accuracy_Real_2_UAVs": 0.6721311475409836,
+            "C1_accuracy_Sim_3_UAVs": 0.8440860215053764,
+            "C6_accuracy_Sim_3_UAVs": 0.8118279569892473,
+            "C1_accuracy_Sim_5_UAVs": 0.5,
+            "C6_accuracy_Sim_5_UAVs": 0.6666666666666666,
+            "l1_accuracy": 0.7573435504469987,
+            "l1_balanced_accuracy": 0.7803345573235414,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.25290697674418605,
+                "r2": 0.06396193888588426,
+                "r3": 0.016176420590325383,
+                "r4": 0.004091129626041593,
+                "r5": 0.001034675225190752
+              },
+              "kappa1": {
+                "r1": 0.501937984496124,
+                "r2": 0.25194174028003125,
+                "r3": 0.12645912932660483,
+                "r4": 0.06347464049533072,
+                "r5": 0.03186033311684236
+              },
+              "kappa2": {
+                "r1": 0.750968992248062,
+                "r2": 0.5639544273180699,
+                "r3": 0.42351228795688384,
+                "r4": 0.3180445960916521,
+                "r5": 0.23884162981688992
+              }
+            }
+          },
+          {
+            "C1_accuracy": 0.7005813953488372,
+            "C1_n": 344,
+            "C3_accuracy": 0.7213114754098361,
+            "C3_n": 122,
+            "C5_accuracy": 0.6947674418604651,
+            "C5_n": 344,
+            "C6_accuracy": 0.7354651162790697,
+            "C6_n": 344,
+            "C3_supra_accuracy": 0.8421052631578947,
+            "C3_supra_n": 95,
+            "C6_accuracy_forged_vs_genuine_dist1": 0.7073170731707317,
+            "C6_n_forged_vs_genuine_dist1": 205,
+            "C6_accuracy_forged_vs_genuine_dist2plus": 0.7769784172661871,
+            "C6_n_forged_vs_genuine_dist2plus": 139,
+            "C6_accuracy_forged_vs_coobserver_dist0": 0.6853932584269663,
+            "C6_n_forged_vs_coobserver_dist0": 89,
+            "C6_accuracy_forged_vs_coobserver_dist1": 0.7394366197183099,
+            "C6_n_forged_vs_coobserver_dist1": 142,
+            "C6_accuracy_forged_vs_coobserver_dist2plus": 0.7699115044247787,
+            "C6_n_forged_vs_coobserver_dist2plus": 113,
+            "balanced_accuracy": 0.7593839249286006,
+            "accuracy_all_scored": 0.7213842058562555,
+            "n_scored": 1127,
+            "C1_vs_C3_supra_roc_auc": 0.8581242350061199,
+            "C1_vs_C5_roc_auc": 0.7704333423472147,
+            "C1_vs_C6_roc_auc": 0.8081733369388858,
+            "C1_accuracy_Real_2_UAVs": 0.5327868852459017,
+            "C6_accuracy_Real_2_UAVs": 0.6557377049180327,
+            "C1_accuracy_Sim_3_UAVs": 0.8494623655913979,
+            "C6_accuracy_Sim_3_UAVs": 0.7849462365591398,
+            "C1_accuracy_Sim_5_UAVs": 0.5,
+            "C6_accuracy_Sim_5_UAVs": 0.75,
+            "l1_accuracy": 0.7151979565772669,
+            "l1_balanced_accuracy": 0.7458180334557324,
+            "l1_n": 783,
+            "l3_evasion": {
+              "kappa0": {
+                "r1": 0.26453488372093026,
+                "r2": 0.06997870470524609,
+                "r3": 0.01851180851214359,
+                "r4": 0.004897019112224032,
+                "r5": 0.0012954323814313574
+              },
+              "kappa1": {
+                "r1": 0.5096899224806202,
+                "r2": 0.2597838170783006,
+                "r3": 0.13240919358835865,
+                "r4": 0.06748763161577195,
+                "r5": 0.03439776572664346
+              },
+              "kappa2": {
+                "r1": 0.7548449612403101,
+                "r2": 0.5697909155098853,
+                "r3": 0.4301038015331401,
+                "r4": 0.32466168739759316,
+                "r5": 0.24506923883984988
+              }
+            }
+          }
+        ]
+      },
+      "mean_std": {
+        "reference": {
+          "C1_accuracy": {
+            "mean": 0.936046511627907,
+            "std": 0.014437659327278455
+          },
+          "C2_accuracy": {
+            "mean": 0.998062015503876,
+            "std": 0.0013703619790436993
+          },
+          "C3_accuracy": {
+            "mean": 0.7814207650273223,
+            "std": 0.013931747304898334
+          },
+          "C5_accuracy": {
+            "mean": 0.9767441860465116,
+            "std": 0.0
+          },
+          "C6_accuracy": {
+            "mean": 0.7315891472868218,
+            "std": 0.027815310260479308
+          },
+          "C3_supra_accuracy": {
+            "mean": 0.9754385964912281,
+            "std": 0.004962152850431927
+          },
+          "C6_accuracy_forged_vs_genuine_dist1": {
+            "mean": 0.6861788617886179,
+            "std": 0.029358487943524834
+          },
+          "C6_accuracy_forged_vs_genuine_dist2plus": {
+            "mean": 0.7985611510791367,
+            "std": 0.02560450420151393
+          },
+          "C6_accuracy_forged_vs_coobserver_dist0": {
+            "mean": 0.6699346405228758,
+            "std": 0.025732051875855602
+          },
+          "C6_accuracy_forged_vs_coobserver_dist1": {
+            "mean": 0.680327868852459,
+            "std": 0.029172344950905253
+          },
+          "C6_accuracy_forged_vs_coobserver_dist2plus": {
+            "mean": 0.8361111111111111,
+            "std": 0.030681558381075707
+          },
+          "balanced_accuracy": {
+            "mean": 0.8810247518019857,
+            "std": 0.006190604521385449
+          },
+          "accuracy_all_scored": {
+            "mean": 0.9147971901200997,
+            "std": 0.003611461013031771
+          },
+          "C1_vs_C3_supra_roc_auc": {
+            "mean": 0.9870308037535699,
+            "std": 0.003340523886112501
+          },
+          "C1_vs_C5_roc_auc": {
+            "mean": 0.9847327384171626,
+            "std": 0.0014142111494571924
+          },
+          "C1_vs_C6_roc_auc": {
+            "mean": 0.9033726000540833,
+            "std": 0.00690792503525804
+          },
+          "C1_accuracy_Real_2_UAVs": {
+            "mean": 0.871584699453552,
+            "std": 0.02533775545217403
+          },
+          "C6_accuracy_Real_2_UAVs": {
+            "mean": 0.7677595628415301,
+            "std": 0.04302736543175853
+          },
+          "C1_accuracy_Sim_3_UAVs": {
+            "mean": 0.9767025089605735,
+            "std": 0.005068865814957326
+          },
+          "C6_accuracy_Sim_3_UAVs": {
+            "mean": 0.7849462365591396,
+            "std": 0.011614230642307983
+          },
+          "C1_accuracy_Sim_5_UAVs": {
+            "mean": 0.9444444444444443,
+            "std": 0.039283710065919325
+          },
+          "C6_accuracy_Sim_5_UAVs": {
+            "mean": 0.3333333333333333,
+            "std": 0.09886183566695658
+          },
+          "l1_accuracy": {
+            "mean": 0.9587058322690507,
+            "std": 0.006110132011241931
+          },
+          "l1_balanced_accuracy": {
+            "mean": 0.9627430980552156,
+            "std": 0.004369966404112955
+          }
+        },
+        "caption": {
+          "C1_accuracy": {
+            "mean": 0.7102713178294574,
+            "std": 0.006851809895218496
+          },
+          "C3_accuracy": {
+            "mean": 0.7240437158469946,
+            "std": 0.0038639714818937063
+          },
+          "C5_accuracy": {
+            "mean": 0.7335271317829458,
+            "std": 0.032050068621203937
+          },
+          "C6_accuracy": {
+            "mean": 0.7354651162790699,
+            "std": 0.009494146289857296
+          },
+          "C3_supra_accuracy": {
+            "mean": 0.8456140350877193,
+            "std": 0.004962152850431927
+          },
+          "C6_accuracy_forged_vs_genuine_dist1": {
+            "mean": 0.7121951219512196,
+            "std": 0.006898602743283397
+          },
+          "C6_accuracy_forged_vs_genuine_dist2plus": {
+            "mean": 0.7697841726618705,
+            "std": 0.015541344600498472
+          },
+          "C6_accuracy_forged_vs_coobserver_dist0": {
+            "mean": 0.6891385767790262,
+            "std": 0.00529668000888801
+          },
+          "C6_accuracy_forged_vs_coobserver_dist1": {
+            "mean": 0.744131455399061,
+            "std": 0.006639500292831424
+          },
+          "C6_accuracy_forged_vs_coobserver_dist2plus": {
+            "mean": 0.7610619469026548,
+            "std": 0.026052391936070333
+          },
+          "balanced_accuracy": {
+            "mean": 0.7637834897320821,
+            "std": 0.005550857278453866
+          },
+          "accuracy_all_scored": {
+            "mean": 0.7364685004436557,
+            "std": 0.013534529652348496
+          },
+          "C1_vs_C3_supra_roc_auc": {
+            "mean": 0.853983068135455,
+            "std": 0.014196710907864975
+          },
+          "C1_vs_C5_roc_auc": {
+            "mean": 0.7853400486749594,
+            "std": 0.01090123048194166
+          },
+          "C1_vs_C6_roc_auc": {
+            "mean": 0.8133408261222282,
+            "std": 0.005448461803987822
+          },
+          "C1_accuracy_Real_2_UAVs": {
+            "mean": 0.5491803278688524,
+            "std": 0.023183828891362186
+          },
+          "C6_accuracy_Real_2_UAVs": {
+            "mean": 0.6557377049180327,
+            "std": 0.013385189851274164
+          },
+          "C1_accuracy_Sim_3_UAVs": {
+            "mean": 0.8602150537634409,
+            "std": 0.019134548838765773
+          },
+          "C6_accuracy_Sim_3_UAVs": {
+            "mean": 0.7956989247311826,
+            "std": 0.011614230642307983
+          },
+          "C1_accuracy_Sim_5_UAVs": {
+            "mean": 0.48148148148148145,
+            "std": 0.026189140043946214
+          },
+          "C6_accuracy_Sim_5_UAVs": {
+            "mean": 0.6944444444444443,
+            "std": 0.039283710065919325
+          },
+          "l1_accuracy": {
+            "mean": 0.7369093231162197,
+            "std": 0.017229549889185247
+          },
+          "l1_balanced_accuracy": {
+            "mean": 0.7631374949000408,
+            "std": 0.014091577652850617
+          }
+        }
+      }
+    }
+  },
+  "mcnemar": {
+    "reference": {
+      "model2_vs_model2_mix": {
+        "only_first_correct": 7,
+        "only_second_correct": 5,
+        "p_value": 0.7744140625
+      },
+      "model3_l2_vs_model3_l2_mix": {
+        "only_first_correct": 29,
+        "only_second_correct": 49,
+        "p_value": 0.030786495821399938
+      },
+      "model2_mix_vs_model3_l2_mix": {
+        "only_first_correct": 15,
+        "only_second_correct": 238,
+        "p_value": 8.22199159264723e-53
+      }
+    },
+    "caption": {
+      "model2_vs_model2_mix": {
+        "only_first_correct": 54,
+        "only_second_correct": 27,
+        "p_value": 0.003596347718824061
+      },
+      "model3_l2_vs_model3_l2_mix": {
+        "only_first_correct": 109,
+        "only_second_correct": 110,
+        "p_value": 1.0
+      },
+      "model2_mix_vs_model3_l2_mix": {
+        "only_first_correct": 71,
+        "only_second_correct": 186,
+        "p_value": 4.674007091452998e-13
+      }
+    }
+  }
+}

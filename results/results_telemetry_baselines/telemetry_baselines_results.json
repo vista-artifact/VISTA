@@ -1,0 +1,561 @@
+{
+  "n_test_pairs": {
+    "C1": 344,
+    "C2": 344,
+    "C3": 122,
+    "C5": 344,
+    "C6": 344
+  },
+  "neighbour_telemetry_available": 1.0,
+  "neighbour_telemetry_tier_agreement_honest": {
+    "within0": 0.38953488372093026,
+    "within1": 0.8866279069767442,
+    "within2": 0.9680232558139535
+  },
+  "baselines": {
+    "B1_iforest": {
+      "threshold": -0.6318805552702195,
+      "false_alarm_target": 0.05,
+      "n_train_reports": 515,
+      "ms_per_report": 0.10451591455219723,
+      "metrics": {
+        "C1_accuracy": 0.9186046511627907,
+        "C1_n": 344,
+        "C2_accuracy": 0.08139534883720931,
+        "C2_n": 344,
+        "C3_accuracy": 0.0,
+        "C3_n": 122,
+        "C5_accuracy": 0.09302325581395349,
+        "C5_n": 344,
+        "C6_accuracy": 0.09302325581395349,
+        "C6_n": 344,
+        "C3_supra_accuracy": 0.0,
+        "C3_supra_n": 95,
+        "C6_accuracy_forged_vs_genuine_dist1": 0.05853658536585366,
+        "C6_n_forged_vs_genuine_dist1": 205,
+        "C6_accuracy_forged_vs_genuine_dist2plus": 0.14388489208633093,
+        "C6_n_forged_vs_genuine_dist2plus": 139,
+        "C6_accuracy_forged_vs_coobserver_dist0": 0.0392156862745098,
+        "C6_n_forged_vs_coobserver_dist0": 102,
+        "C6_accuracy_forged_vs_coobserver_dist1": 0.08196721311475409,
+        "C6_n_forged_vs_coobserver_dist1": 122,
+        "C6_accuracy_forged_vs_coobserver_dist2plus": 0.15,
+        "C6_n_forged_vs_coobserver_dist2plus": 120,
+        "balanced_accuracy": 0.3372093023255814,
+        "accuracy_all_scored": 0.27736233854520737,
+        "n_scored": 1471,
+        "C1_vs_C3_supra_roc_auc": 0.4534271725826193,
+        "C1_vs_C5_roc_auc": 0.4986056652244456,
+        "C1_vs_C6_roc_auc": 0.4986056652244456,
+        "C1_accuracy_Real_2_UAVs": 0.8360655737704918,
+        "C6_accuracy_Real_2_UAVs": 0.23770491803278687,
+        "C1_accuracy_Sim_3_UAVs": 0.956989247311828,
+        "C6_accuracy_Sim_3_UAVs": 0.016129032258064516,
+        "C1_accuracy_Sim_5_UAVs": 1.0,
+        "C6_accuracy_Sim_5_UAVs": 0.0,
+        "l1_accuracy": 0.4444444444444444,
+        "l1_balanced_accuracy": 0.3372093023255814,
+        "l1_n": 783,
+        "l3_evasion": {
+          "kappa0": {
+            "r1": 0.9069767441860466,
+            "r2": 0.8226068144943214,
+            "r3": 0.7460852503553148,
+            "r4": 0.6766819712524949,
+            "r5": 0.6137348111359837
+          },
+          "kappa1": {
+            "r1": 0.9379844961240311,
+            "r2": 0.8798149149690525,
+            "r3": 0.825252749699654,
+            "r4": 0.7740742846020011,
+            "r5": 0.7260696778049779
+          },
+          "kappa2": {
+            "r1": 0.9689922480620154,
+            "r2": 0.9389459768042785,
+            "r3": 0.9098313728723628,
+            "r4": 0.8816195473569407,
+            "r5": 0.8542825071288185
+          }
+        }
+      }
+    },
+    "B2_tier": {
+      "selected": "B2_tier_k1",
+      "val_l1_balanced": 0.5975177304964538,
+      "metrics": {
+        "C1_accuracy": 0.8866279069767442,
+        "C1_n": 344,
+        "C2_accuracy": 0.11337209302325581,
+        "C2_n": 344,
+        "C3_accuracy": 0.4426229508196721,
+        "C3_n": 122,
+        "C5_accuracy": 0.3488372093023256,
+        "C5_n": 344,
+        "C6_accuracy": 0.3488372093023256,
+        "C6_n": 344,
+        "C3_supra_accuracy": 0.5578947368421052,
+        "C3_supra_n": 95,
+        "C6_accuracy_forged_vs_genuine_dist1": 0.17073170731707318,
+        "C6_n_forged_vs_genuine_dist1": 205,
+        "C6_accuracy_forged_vs_genuine_dist2plus": 0.6115107913669064,
+        "C6_n_forged_vs_genuine_dist2plus": 139,
+        "C6_accuracy_forged_vs_coobserver_dist0": 0.0,
+        "C6_n_forged_vs_coobserver_dist0": 102,
+        "C6_accuracy_forged_vs_coobserver_dist1": 0.0,
+        "C6_n_forged_vs_coobserver_dist1": 122,
+        "C6_accuracy_forged_vs_coobserver_dist2plus": 1.0,
+        "C6_n_forged_vs_coobserver_dist2plus": 120,
+        "balanced_accuracy": 0.5977866177070583,
+        "accuracy_all_scored": 0.43303874915023793,
+        "n_scored": 1471,
+        "C1_accuracy_Real_2_UAVs": 0.9344262295081968,
+        "C6_accuracy_Real_2_UAVs": 0.5409836065573771,
+        "C1_accuracy_Sim_3_UAVs": 0.8602150537634409,
+        "C6_accuracy_Sim_3_UAVs": 0.25268817204301075,
+        "C1_accuracy_Sim_5_UAVs": 0.8611111111111112,
+        "C6_accuracy_Sim_5_UAVs": 0.19444444444444445,
+        "l1_accuracy": 0.6104725415070242,
+        "l1_balanced_accuracy": 0.5977866177070583,
+        "l1_n": 783,
+        "l3_evasion": {
+          "kappa0": {
+            "r1": 0.6511627906976745,
+            "r2": 0.4240129799891834,
+            "r3": 0.27610147534179386,
+            "r4": 0.17978700719930765,
+            "r5": 0.11707060933908406
+          },
+          "kappa1": {
+            "r1": 0.7674418604651163,
+            "r2": 0.588967009194159,
+            "r3": 0.4519979372885407,
+            "r4": 0.34688213791911265,
+            "r5": 0.2662118732867609
+          },
+          "kappa2": {
+            "r1": 0.8837209302325582,
+            "r2": 0.7809626825310979,
+            "r3": 0.6901530682832958,
+            "r4": 0.6099027115061685,
+            "r5": 0.5389837915635907
+          }
+        }
+      }
+    },
+    "B2_count": {
+      "selected": "B2_count_tau1.0",
+      "val_l1_balanced": 0.6329787234042553,
+      "metrics": {
+        "C1_accuracy": 0.7703488372093024,
+        "C1_n": 344,
+        "C2_accuracy": 0.22965116279069767,
+        "C2_n": 344,
+        "C3_accuracy": 0.7049180327868853,
+        "C3_n": 122,
+        "C5_accuracy": 0.5,
+        "C5_n": 344,
+        "C6_accuracy": 0.5,
+        "C6_n": 344,
+        "C3_supra_accuracy": 0.7894736842105263,
+        "C3_supra_n": 95,
+        "C6_accuracy_forged_vs_genuine_dist1": 0.36585365853658536,
+        "C6_n_forged_vs_genuine_dist1": 205,
+        "C6_accuracy_forged_vs_genuine_dist2plus": 0.697841726618705,
+        "C6_n_forged_vs_genuine_dist2plus": 139,
+        "C6_accuracy_forged_vs_coobserver_dist0": 0.13725490196078433,
+        "C6_n_forged_vs_coobserver_dist0": 102,
+        "C6_accuracy_forged_vs_coobserver_dist1": 0.4098360655737705,
+        "C6_n_forged_vs_coobserver_dist1": 122,
+        "C6_accuracy_forged_vs_coobserver_dist2plus": 0.9,
+        "C6_n_forged_vs_coobserver_dist2plus": 120,
+        "balanced_accuracy": 0.6866075071399429,
+        "accuracy_all_scored": 0.5186947654656696,
+        "n_scored": 1471,
+        "C1_accuracy_Real_2_UAVs": 0.8524590163934426,
+        "C6_accuracy_Real_2_UAVs": 0.5573770491803278,
+        "C1_accuracy_Sim_3_UAVs": 0.6881720430107527,
+        "C6_accuracy_Sim_3_UAVs": 0.5161290322580645,
+        "C1_accuracy_Sim_5_UAVs": 0.9166666666666666,
+        "C6_accuracy_Sim_5_UAVs": 0.2222222222222222,
+        "l1_accuracy": 0.6538952745849298,
+        "l1_balanced_accuracy": 0.6866075071399429,
+        "l1_n": 783,
+        "l3_evasion": {
+          "kappa0": {
+            "r1": 0.5,
+            "r2": 0.25,
+            "r3": 0.125,
+            "r4": 0.0625,
+            "r5": 0.03125
+          },
+          "kappa1": {
+            "r1": 0.6666666666666667,
+            "r2": 0.44444444444444453,
+            "r3": 0.2962962962962964,
+            "r4": 0.19753086419753096,
+            "r5": 0.13168724279835398
+          },
+          "kappa2": {
+            "r1": 0.8333333333333333,
+            "r2": 0.6944444444444443,
+            "r3": 0.5787037037037035,
+            "r4": 0.4822530864197529,
+            "r5": 0.40187757201646074
+          }
+        }
+      }
+    },
+    "B2_vote": {
+      "selected": "B2_vote_k0",
+      "val_l1_balanced": 0.6223404255319149,
+      "metrics": {
+        "C1_accuracy": 0.5203488372093024,
+        "C1_n": 344,
+        "C2_accuracy": 0.4796511627906977,
+        "C2_n": 344,
+        "C3_accuracy": 0.7622950819672131,
+        "C3_n": 122,
+        "C5_accuracy": 0.6540697674418605,
+        "C5_n": 344,
+        "C6_accuracy": 0.6540697674418605,
+        "C6_n": 344,
+        "C3_supra_accuracy": 0.8736842105263158,
+        "C3_supra_n": 95,
+        "C6_accuracy_forged_vs_genuine_dist1": 0.5609756097560976,
+        "C6_n_forged_vs_genuine_dist1": 205,
+        "C6_accuracy_forged_vs_genuine_dist2plus": 0.7913669064748201,
+        "C6_n_forged_vs_genuine_dist2plus": 139,
+        "C6_accuracy_forged_vs_coobserver_dist0": 0.12745098039215685,
+        "C6_n_forged_vs_coobserver_dist0": 102,
+        "C6_accuracy_forged_vs_coobserver_dist1": 0.8524590163934426,
+        "C6_n_forged_vs_coobserver_dist1": 122,
+        "C6_accuracy_forged_vs_coobserver_dist2plus": 0.9,
+        "C6_n_forged_vs_coobserver_dist2plus": 120,
+        "balanced_accuracy": 0.6827009383924928,
+        "accuracy_all_scored": 0.5961930659415363,
+        "n_scored": 1471,
+        "C1_accuracy_Real_2_UAVs": 0.36885245901639346,
+        "C6_accuracy_Real_2_UAVs": 0.8524590163934426,
+        "C1_accuracy_Sim_3_UAVs": 0.6344086021505376,
+        "C6_accuracy_Sim_3_UAVs": 0.521505376344086,
+        "C1_accuracy_Sim_5_UAVs": 0.4444444444444444,
+        "C6_accuracy_Sim_5_UAVs": 0.6666666666666666,
+        "l1_accuracy": 0.6219667943805874,
+        "l1_balanced_accuracy": 0.6827009383924928,
+        "l1_n": 783,
+        "l3_evasion": {
+          "kappa0": {
+            "r1": 0.3459302325581395,
+            "r2": 0.11966772579772847,
+            "r3": 0.041396684214911876,
+            "r4": 0.014320364597600327,
+            "r5": 0.004953847055565229
+          },
+          "kappa1": {
+            "r1": 0.563953488372093,
+            "r2": 0.31804353704705246,
+            "r3": 0.17936176217188424,
+            "r4": 0.10115169145739983,
+            "r5": 0.05704484925213828
+          },
+          "kappa2": {
+            "r1": 0.7819767441860465,
+            "r2": 0.6114876284478096,
+            "r3": 0.478169104803665,
+            "r4": 0.37391711974472636,
+            "r5": 0.2923944918934052
+          }
+        }
+      }
+    },
+    "B2_count_fa5": {
+      "tau": 3.2657594107670507,
+      "false_alarm_target": 0.05,
+      "metrics": {
+        "C1_accuracy": 0.9941860465116279,
+        "C1_n": 344,
+        "C2_accuracy": 0.005813953488372093,
+        "C2_n": 344,
+        "C3_accuracy": 0.01639344262295082,
+        "C3_n": 122,
+        "C5_accuracy": 0.023255813953488372,
+        "C5_n": 344,
+        "C6_accuracy": 0.023255813953488372,
+        "C6_n": 344,
+        "C3_supra_accuracy": 0.021052631578947368,
+        "C3_supra_n": 95,
+        "C6_accuracy_forged_vs_genuine_dist1": 0.0,
+        "C6_n_forged_vs_genuine_dist1": 205,
+        "C6_accuracy_forged_vs_genuine_dist2plus": 0.05755395683453238,
+        "C6_n_forged_vs_genuine_dist2plus": 139,
+        "C6_accuracy_forged_vs_coobserver_dist0": 0.0,
+        "C6_n_forged_vs_coobserver_dist0": 102,
+        "C6_accuracy_forged_vs_coobserver_dist1": 0.0,
+        "C6_n_forged_vs_coobserver_dist1": 122,
+        "C6_accuracy_forged_vs_coobserver_dist2plus": 0.06666666666666667,
+        "C6_n_forged_vs_coobserver_dist2plus": 120,
+        "balanced_accuracy": 0.34616483068135456,
+        "accuracy_all_scored": 0.2460910944935418,
+        "n_scored": 1471,
+        "C1_vs_C3_supra_roc_auc": 0.8115973072215423,
+        "C1_vs_C5_roc_auc": 0.639792624391563,
+        "C1_vs_C6_roc_auc": 0.639792624391563,
+        "C1_accuracy_Real_2_UAVs": 1.0,
+        "C6_accuracy_Real_2_UAVs": 0.03278688524590164,
+        "C1_accuracy_Sim_3_UAVs": 0.989247311827957,
+        "C6_accuracy_Sim_3_UAVs": 0.021505376344086023,
+        "C1_accuracy_Sim_5_UAVs": 1.0,
+        "C6_accuracy_Sim_5_UAVs": 0.0,
+        "l1_accuracy": 0.4495530012771392,
+        "l1_balanced_accuracy": 0.34616483068135456,
+        "l1_n": 783,
+        "l3_evasion": {
+          "kappa0": {
+            "r1": 0.9767441860465116,
+            "r2": 0.9540292049756625,
+            "r3": 0.931842479278554,
+            "r4": 0.9101717239464946,
+            "r5": 0.889004939668669
+          },
+          "kappa1": {
+            "r1": 0.9844961240310077,
+            "r2": 0.9692326182320773,
+            "r3": 0.9542057559339056,
+            "r4": 0.9394118682450078,
+            "r5": 0.9248473431559379
+          },
+          "kappa2": {
+            "r1": 0.9922480620155039,
+            "r2": 0.9845562165735232,
+            "r3": 0.9769239978403951,
+            "r4": 0.9693509435935703,
+            "r5": 0.9618365951936202
+          }
+        }
+      }
+    }
+  },
+  "B2_selected": "B2_count",
+  "b2_val_grid": {
+    "B2_tier_k0": 0.5815602836879432,
+    "B2_tier_k1": 0.5975177304964538,
+    "B2_tier_k2": 0.5195035460992907,
+    "B2_count_tau0.1": 0.5673758865248226,
+    "B2_count_tau0.2": 0.5975177304964538,
+    "B2_count_tau0.3": 0.5992907801418439,
+    "B2_count_tau0.4": 0.5957446808510638,
+    "B2_count_tau0.5": 0.6028368794326241,
+    "B2_count_tau0.6": 0.6028368794326241,
+    "B2_count_tau0.7": 0.5957446808510638,
+    "B2_count_tau0.8": 0.6205673758865249,
+    "B2_count_tau0.9": 0.624113475177305,
+    "B2_count_tau1.0": 0.6329787234042553,
+    "B2_count_tau1.1": 0.6329787234042553,
+    "B2_count_tau1.2": 0.624113475177305,
+    "B2_count_tau1.3": 0.6170212765957447,
+    "B2_count_tau1.4": 0.5904255319148937,
+    "B2_count_tau1.5": 0.5886524822695035,
+    "B2_count_tau1.6": 0.5815602836879432,
+    "B2_count_tau1.7": 0.5780141843971631,
+    "B2_count_tau1.8": 0.5797872340425532,
+    "B2_count_tau1.9": 0.5638297872340425,
+    "B2_count_tau2.0": 0.5620567375886525,
+    "B2_count_tau2.1": 0.5319148936170213,
+    "B2_count_tau2.2": 0.5319148936170213,
+    "B2_count_tau2.3": 0.5283687943262412,
+    "B2_count_tau2.4": 0.5230496453900709,
+    "B2_count_tau2.5": 0.5212765957446809,
+    "B2_count_tau2.6": 0.5212765957446809,
+    "B2_count_tau2.7": 0.5159574468085106,
+    "B2_count_tau2.8": 0.5106382978723404,
+    "B2_count_tau2.9": 0.5088652482269503,
+    "B2_count_tau3.0": 0.5053191489361701,
+    "B2_vote_k0": 0.6223404255319149,
+    "B2_vote_k1": 0.5957446808510638,
+    "B2_vote_k2": 0.5265957446808511
+  },
+  "vista": {
+    "VISTA Model 2": {
+      "C1_accuracy": 0.9767441860465116,
+      "C1_n": 344,
+      "C2_accuracy": 1.0,
+      "C2_n": 344,
+      "C3_accuracy": 0.7622950819672131,
+      "C3_n": 122,
+      "C5_accuracy": 0.9738372093023255,
+      "C5_n": 344,
+      "C6_accuracy": 0.029069767441860465,
+      "C6_n": 344,
+      "C3_supra_accuracy": 0.9789473684210527,
+      "C3_supra_n": 95,
+      "C6_accuracy_forged_vs_genuine_dist1": 0.01951219512195122,
+      "C6_n_forged_vs_genuine_dist1": 205,
+      "C6_accuracy_forged_vs_genuine_dist2plus": 0.04316546762589928,
+      "C6_n_forged_vs_genuine_dist2plus": 139,
+      "C6_accuracy_forged_vs_coobserver_dist0": 0.00980392156862745,
+      "C6_n_forged_vs_coobserver_dist0": 102,
+      "C6_accuracy_forged_vs_coobserver_dist1": 0.02459016393442623,
+      "C6_n_forged_vs_coobserver_dist1": 122,
+      "C6_accuracy_forged_vs_coobserver_dist2plus": 0.05,
+      "C6_n_forged_vs_coobserver_dist2plus": 120,
+      "balanced_accuracy": 0.6615871073031415,
+      "accuracy_all_scored": 0.7600271923861319,
+      "n_scored": 1471,
+      "C1_vs_C3_supra_roc_auc": 0.9813647490820073,
+      "C1_vs_C5_roc_auc": 0.9913551243915629,
+      "C1_vs_C6_roc_auc": 0.574385647647377,
+      "C1_accuracy_Real_2_UAVs": 0.9590163934426229,
+      "C6_accuracy_Real_2_UAVs": 0.06557377049180328,
+      "C1_accuracy_Sim_3_UAVs": 0.9838709677419355,
+      "C6_accuracy_Sim_3_UAVs": 0.010752688172043012,
+      "C1_accuracy_Sim_5_UAVs": 1.0,
+      "C6_accuracy_Sim_5_UAVs": 0.0,
+      "l1_accuracy": 0.9757343550446999,
+      "l1_balanced_accuracy": 0.9765095879232965,
+      "l1_n": 783,
+      "l3_evasion": {
+        "kappa0": {
+          "r1": 0.9709302325581395,
+          "r2": 0.9427055164954028,
+          "r3": 0.9153012863647224,
+          "r4": 0.8886936908308642,
+          "r5": 0.8628595719113623
+        },
+        "kappa1": {
+          "r1": 0.9806201550387597,
+          "r2": 0.961615888468241,
+          "r3": 0.9429799216374611,
+          "r4": 0.9247051169545646,
+          "r5": 0.9067844751531194
+        },
+        "kappa2": {
+          "r1": 0.9903100775193798,
+          "r2": 0.98071404963644,
+          "r3": 0.9712110065198079,
+          "r4": 0.9618000471543059,
+          "r5": 0.9524802792555238
+        }
+      }
+    },
+    "VISTA Model 3-L2": {
+      "C1_accuracy": 0.936046511627907,
+      "C1_n": 344,
+      "C2_accuracy": 1.0,
+      "C2_n": 344,
+      "C3_accuracy": 0.7704918032786885,
+      "C3_n": 122,
+      "C5_accuracy": 0.9593023255813954,
+      "C5_n": 344,
+      "C6_accuracy": 0.6715116279069767,
+      "C6_n": 344,
+      "C3_supra_accuracy": 0.9789473684210527,
+      "C3_supra_n": 95,
+      "C6_accuracy_forged_vs_genuine_dist1": 0.6097560975609756,
+      "C6_n_forged_vs_genuine_dist1": 205,
+      "C6_accuracy_forged_vs_genuine_dist2plus": 0.762589928057554,
+      "C6_n_forged_vs_genuine_dist2plus": 139,
+      "C6_accuracy_forged_vs_coobserver_dist0": 0.5784313725490197,
+      "C6_n_forged_vs_coobserver_dist0": 102,
+      "C6_accuracy_forged_vs_coobserver_dist1": 0.6147540983606558,
+      "C6_n_forged_vs_coobserver_dist1": 122,
+      "C6_accuracy_forged_vs_coobserver_dist2plus": 0.8083333333333333,
+      "C6_n_forged_vs_coobserver_dist2plus": 120,
+      "balanced_accuracy": 0.8621685026519788,
+      "accuracy_all_scored": 0.8973487423521413,
+      "n_scored": 1471,
+      "C1_vs_C3_supra_roc_auc": 0.9812270501835986,
+      "C1_vs_C5_roc_auc": 0.9818102690643591,
+      "C1_vs_C6_roc_auc": 0.891867225527312,
+      "C1_accuracy_Real_2_UAVs": 0.8934426229508197,
+      "C6_accuracy_Real_2_UAVs": 0.6721311475409836,
+      "C1_accuracy_Sim_3_UAVs": 0.9731182795698925,
+      "C6_accuracy_Sim_3_UAVs": 0.7419354838709677,
+      "C1_accuracy_Sim_5_UAVs": 0.8888888888888888,
+      "C6_accuracy_Sim_5_UAVs": 0.3055555555555556,
+      "l1_accuracy": 0.9514687100893997,
+      "l1_balanced_accuracy": 0.9580987352101183,
+      "l1_n": 783,
+      "l3_evasion": {
+        "kappa0": {
+          "r1": 0.3284883720930233,
+          "r2": 0.10790461060032452,
+          "r3": 0.03544540987743219,
+          "r4": 0.011643404988807667,
+          "r5": 0.0038247231503932165
+        },
+        "kappa1": {
+          "r1": 0.5523255813953489,
+          "r2": 0.3050635478637102,
+          "r3": 0.1684944014363516,
+          "r4": 0.09306376823519422,
+          "r5": 0.05140149989734565
+        },
+        "kappa2": {
+          "r1": 0.7761627906976745,
+          "r2": 0.602428677663602,
+          "r3": 0.4675827236516911,
+          "r4": 0.3629203116715161,
+          "r5": 0.2816852419078337
+        }
+      }
+    }
+  },
+  "mcnemar_vs_vista": {
+    "VISTA Model 2": {
+      "B1_iforest": {
+        "only_first_correct": 742,
+        "only_second_correct": 32,
+        "p_value": 1.1488973143098785e-176
+      },
+      "B2_tier": {
+        "only_first_correct": 603,
+        "only_second_correct": 122,
+        "p_value": 2.674553640270235e-77
+      },
+      "B2_count": {
+        "only_first_correct": 530,
+        "only_second_correct": 175,
+        "p_value": 2.3137930083495696e-42
+      },
+      "B2_vote": {
+        "only_first_correct": 466,
+        "only_second_correct": 225,
+        "p_value": 2.83801125525706e-20
+      },
+      "B2_count_fa5": {
+        "only_first_correct": 770,
+        "only_second_correct": 14,
+        "p_value": 6.772930628457912e-207
+      }
+    },
+    "VISTA Model 3-L2": {
+      "B1_iforest": {
+        "only_first_correct": 937,
+        "only_second_correct": 25,
+        "p_value": 9.419428422358267e-241
+      },
+      "B2_tier": {
+        "only_first_correct": 728,
+        "only_second_correct": 45,
+        "p_value": 9.02678119071533e-160
+      },
+      "B2_count": {
+        "only_first_correct": 612,
+        "only_second_correct": 55,
+        "p_value": 6.07620018548782e-120
+      },
+      "B2_vote": {
+        "only_first_correct": 519,
+        "only_second_correct": 76,
+        "p_value": 4.6795981991081097e-82
+      },
+      "B2_count_fa5": {
+        "only_first_correct": 981,
+        "only_second_correct": 23,
+        "p_value": 3.929267228809457e-256
+      }
+    }
+  }
+}

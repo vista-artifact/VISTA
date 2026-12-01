@@ -1,0 +1,21 @@
+# downloaded at first use
+AirCopBench_Data/
+models/*/
+# links and outputs created in code/ by setup/link_assets.sh and the jobs
+code/AirCop_Text_Telemetry_*.csv
+code/removed_parser_errors.csv
+code/captions_cache
+code/AirCopBench_Data
+code/density_classifier
+code/smolvlm-uav-results-tier
+code/saved_*/
+code/results_*/
+code/logs/
+code/PREFLIGHT_PASSED
+jetson/results_jetson/
+dataset/Telemetry_to_Text/*_text.csv
+dataset/Telemetry_to_Text/AirCop_merged.csv
+dataset/Telemetry_to_Text/scene_device_counts.csv
+dataset/Telemetry_to_Text/device_count_log.txt
+__pycache__/
+*.pyc
